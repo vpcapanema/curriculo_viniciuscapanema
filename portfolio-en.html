@@ -207,9 +207,11 @@ a:hover{color:var(--accent);opacity:.92}
 :where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
 <link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
+<link rel="stylesheet" href="./static/cv-vpc-header.css?v=1">
+<script src="./static/cv-vpc-header.js?v=1" defer></script>
 </head>
 <body>
-  <nav class="nav">
+  <nav class="nav cv-vpc-header">
     <div class="nav-inner">
       <a href="https://www.vpc-websistemas.com.br/" class="logo" aria-label="VPC-WEBSISTEMAS E GEOINFORMAÇÃO — Inteligência em geoprocessamento e sensoriamento remoto">
         <span class="brand-lockup">
@@ -220,8 +222,11 @@ a:hover{color:var(--accent);opacity:.92}
       </a>
       <div class="nav-actions">
         <a class="btn" href="./index-en.html">Resume</a>
-        <a class="btn" href="./portfolio.html" title="Versão em Português"><i class="bi bi-globe"></i> PT</a>
-        <button type="button" class="btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-moon"></i></button>
+        <div class="cv-language-selector" role="group" aria-label="Language">
+          <a class="btn cv-language-option" href="./portfolio.html" hreflang="pt-br" lang="pt-br" aria-label="Português (Brasil)" title="Português (Brasil)"><img src="./static/brand/flag-br.svg" width="28" height="20" alt="" aria-hidden="true"></a>
+          <a class="btn cv-language-option" href="./portfolio-en.html" hreflang="en" lang="en" aria-label="English (United States)" title="English (United States)" aria-current="page"><img src="./static/brand/flag-us.svg" width="28" height="20" alt="" aria-hidden="true"></a>
+        </div>
+        <button type="button" class="btn cv-theme-control" id="themeToggle" aria-label="Switch to dark mode" data-label-light="Switch to light mode" data-label-dark="Switch to dark mode"><svg class="cv-theme-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.45A8.95 8.95 0 0 1 9.55 3.3 9 9 0 1 0 20.7 14.45Z"/></svg><svg class="cv-theme-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg></button>
       </div>
     </div>
   </nav>

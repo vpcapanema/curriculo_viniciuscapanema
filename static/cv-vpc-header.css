@@ -1,0 +1,59 @@
+/* Exo 2, from the VPC's own variable font; subset covers the header's PT/EN text. */
+@font-face {
+  font-family: "VPC Exo 2";
+  src: url("./fonts/exo2-vpc-latin.woff") format("woff");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+.nav.cv-vpc-header {
+  --vpc-header-lime: #8dd500;
+  --vpc-header-text: #cfdaea;
+}
+.nav.cv-vpc-header .logo,
+.nav.cv-vpc-header .nav-actions > .btn,
+.nav.cv-vpc-header .cv-language-selector {
+  font-family: "VPC Exo 2", "Exo 2", Arial, sans-serif;
+}
+.nav.cv-vpc-header .logo-role,
+.nav.cv-vpc-header .logo-meta-item > i {
+  color: var(--vpc-header-lime);
+}
+.nav.cv-vpc-header .nav-actions .cv-language-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav.cv-vpc-header .nav-actions :is(.cv-language-option, .cv-theme-control) {
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+  color: var(--vpc-header-text);
+  border: 1px solid rgb(255 255 255 / 19%);
+  border-radius: 999px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+.nav.cv-vpc-header .nav-actions :is(.cv-language-option, .cv-theme-control):hover,
+.nav.cv-vpc-header .nav-actions .cv-language-option[aria-current="page"] {
+  color: #fff;
+  border-color: var(--vpc-header-lime);
+  opacity: 1;
+}
+.nav.cv-vpc-header .nav-actions :is(.cv-language-option, .cv-theme-control):focus-visible {
+  outline: 2px solid var(--vpc-header-lime);
+  outline-offset: 2px;
+}
+.cv-language-option img {
+  display: block;
+  border-radius: 2px;
+  width: 26px;
+  height: auto;
+}
+.cv-theme-control svg { pointer-events: none; }
+.cv-theme-control .cv-theme-sun { display: none; }
+:root:not(.light) .cv-theme-control .cv-theme-moon { display: none; }
+:root:not(.light) .cv-theme-control .cv-theme-sun { display: block; }
