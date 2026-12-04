@@ -1,0 +1,13 @@
+/* Publication list: title above the artwork and bibliographic details. */
+.publication-stacked{padding:20px 0;scroll-margin-top:6rem}
+.publication-stacked > h3{display:block;line-height:1.42;margin:0 0 14px;font-size:1.04rem;overflow-wrap:anywhere}
+.publication-stacked > h3 a{color:inherit}
+.publication-stacked > h3 a:hover{color:var(--accent)}
+.publication-stacked-body{display:grid;grid-template-columns:clamp(78px,18vw,128px) minmax(0,1fr);gap:14px;align-items:start}
+.publication-stacked .publication-copy{min-width:0;overflow-wrap:anywhere}
+.publication-stacked .publication-meta-line{margin:0 0 8px;color:var(--muted);font-size:.87rem;line-height:1.6}
+.publication-stacked .publication-meta-line:last-child{margin-bottom:0}
+.publication-art{display:block;min-width:0;overflow:hidden;border-radius:9px;border:1px solid var(--line);background:#fff}
+.publication-art img{width:100%;height:auto;max-height:170px;display:block;object-fit:contain}
+.publication-art-caption{display:block;background:#071b45;color:#fff;text-align:center;padding:6px 4px;font:700 clamp(8px,1.45vw,11px)/1.2 Arial,sans-serif;letter-spacing:.045em}
+@media(max-width:480px){.publication-stacked-body{gap:10px}.publication-stacked{padding:16px 0}.publication-stacked > h3{font-size:1rem}}
