@@ -600,6 +600,7 @@ a:hover{color:var(--accent);opacity:.92}
 }
 :where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
+<link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 </head>
 <body>
   <nav class="nav">
@@ -620,7 +621,8 @@ a:hover{color:var(--accent);opacity:.92}
     </div>
   </nav>
 
-  <section class="hero">
+  <div class="vpc-band vpc-opening vpc-dark">
+<section class="hero">
     <div class="hero-text">
       <h1><span>Remote Sensing</span>, Geospatial Processing, <span>Data Engineering</span> and Systems Development</h1>
       <p class="lead">Forest Engineer with an M.Sc. and a Ph.D. in Remote Sensing from INPE, experienced in applied scientific research, climate change, infrastructure, transport logistics, and geospatial systems development. Leads the full lifecycle of geospatial solutions, from science-based conceptual framing and methodological modeling to data architecture, development, deployment, and operation, using open-source technologies and interoperability based on OGC standards.</p>
@@ -639,16 +641,20 @@ a:hover{color:var(--accent);opacity:.92}
     </div>
     <div class="hero-avatar"><img src="./static/img/vinicius-capanema-2026.jpg" alt="Vinicius Capanema"></div>
   </section>
+  </div>
 
-  <section class="section reveal">
+  <div class="vpc-band vpc-light">
+<section class="section reveal">
     <div class="card mb-24 synthesis-card">
       <h2>Summary</h2>
       <p>Forest Engineer with an M.Sc. and a Ph.D. in Remote Sensing from INPE, experienced in applied scientific research, climate change, infrastructure, transport logistics, and geospatial systems development. Designs, architects, develops, and implements geospatial applications grounded in scientific methodology. Uses an open-source technology stack, OGC-based interoperability, and geospatial data infrastructures. Has developed <strong>13 production web applications</strong>, processed <strong>1.36 million geospatial records</strong>, and supported road monitoring, territorial intelligence, and climate-risk analysis at scale.</p>
       <p>Transforms technical and scientific problems into operational applications for monitoring, analysis, and territorial intelligence. Structures data acquisition, integration, validation, and publication workflows by combining remote sensing, spatial modeling, data engineering, geospatial databases, APIs, back-end systems, and front-end interfaces. Focuses on methodological traceability, analytical performance, and operational delivery for applied research, management, and decision-making.</p>
     </div>
   </section>
+  </div>
 
-  <section class="section reveal">
+  <div class="vpc-band vpc-territory vpc-dark">
+<section class="section reveal">
     <div class="split">
       <aside class="content">
         <!-- Core Competencies -->
@@ -1120,8 +1126,11 @@ a:hover{color:var(--accent);opacity:.92}
       </main>
     </div>
   </section>
+  </div>
 
-  <section class="section reveal">
+  <div class="vpc-between">
+<div class="vpc-band vpc-institutional vpc-dark">
+<section class="section reveal">
     <div class="card mb-24">
       <h2 class="mb-16">VPC-WEBSISTEMAS E GEOINFORMAÇÃO</h2>
       <p><strong>Inteligência em geoprocessamento e sensoriamento remoto.</strong></p>
@@ -1137,8 +1146,11 @@ a:hover{color:var(--accent);opacity:.92}
       </div>
     </div>
   </section>
+  </div>
+  </div>
 
-  <section class="section reveal" id="contact">
+  <div class="vpc-band vpc-light vpc-contact">
+<section class="section reveal" id="contact">
     <div class="card">
       <h2 class="mb-16 text-center">Get in Touch</h2>
       <p class="text-center text-muted mb-24">Have a project in mind? Send your message securely.</p>
@@ -1150,6 +1162,7 @@ a:hover{color:var(--accent);opacity:.92}
       </form>
     </div>
   </section>
+  </div>
 
   <footer class="footer">
     <div class="footer-action">
@@ -1186,10 +1199,10 @@ window.addEventListener('load',()=>{
 // Theme
 const root=document.documentElement;
 const saved=localStorage.getItem('v07-theme');
-if(saved==='light'){
-  root.classList.add('light');
-}else if(!saved){
+if(saved==='dark'){
   root.classList.add('dark');
+}else{
+  root.classList.add('light');
 }
 document.getElementById('themeToggle')?.addEventListener('click',()=>{
   if(root.classList.contains('light')){

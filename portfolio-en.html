@@ -206,6 +206,7 @@ a:hover{color:var(--accent);opacity:.92}
 }
 :where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
+<link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 </head>
 <body>
   <nav class="nav">
@@ -225,7 +226,8 @@ a:hover{color:var(--accent);opacity:.92}
     </div>
   </nav>
 
-  <header class="header">
+  <div class="vpc-band vpc-opening vpc-dark">
+<header class="header">
     <div class="header-copy">
       <h1>Project Portfolio</h1>
       <p>Geospatial solutions designed to turn complex data into reliable information, territorial intelligence, and better-informed decisions.</p>
@@ -240,8 +242,11 @@ a:hover{color:var(--accent);opacity:.92}
       <p class="portfolio-site"><a href="https://www.vpc-websistemas.com.br/" target="_blank" rel="noopener noreferrer">www.vpc-websistemas.com.br</a></p>
     </div>
   </header>
+  </div>
 
-  <main class="container">
+  <main>
+<div class="vpc-band vpc-light">
+    <div class="container">
     <section class="container">
       <h2 class="section-title">Production Solutions</h2>
       <section class="filters reveal">
@@ -472,7 +477,11 @@ a:hover{color:var(--accent);opacity:.92}
       </div>
     </div>
 
-    <section class="panel reveal mt-40">
+    
+    </div>
+  </div>
+<div class="vpc-band vpc-territory vpc-dark">
+    <div class="container"><section class="panel reveal mt-40">
       <h2>Technologies & Competencies</h2>
       <div class="tech-tags">
         <span class="tag">Multi-Criteria Analysis (AHP)</span>
@@ -508,7 +517,12 @@ a:hover{color:var(--accent);opacity:.92}
       </div>
     </section>
 
-    <section class="panel reveal mt-40 leadership">
+    
+    </div>
+  </div>
+<div class="vpc-between">
+<div class="vpc-band vpc-institutional vpc-dark">
+    <div class="container"><section class="panel reveal mt-40 leadership">
       <img src="./static/img/vinicius-capanema-2026.jpg" alt="Vinicius Capanema">
       <div>
         <h2>Vinicius Capanema</h2>
@@ -520,12 +534,18 @@ a:hover{color:var(--accent);opacity:.92}
         </div>
       </div>
     </section>
+  
+    </div>
+  </div>
+</div>
   </main>
 
-  <footer class="footer">
-    <div class="footer-action">
+  <div class="vpc-band vpc-light vpc-return">
+<div class="footer-action">
       <a class="btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false"><i class="bi bi-arrow-up"></i> Back to Top</a>
     </div>
+  </div>
+  <footer class="footer">
     Institutional portfolio of VPC-WEBSISTEMAS E GEOINFORMAÇÃO<br>
     Founded and led by Vinicius Capanema · 2025
   </footer>
@@ -571,7 +591,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     });
   }
 
-  if(savedTheme==='light') root.classList.add('light');
+  if(savedTheme!=='dark') root.classList.add('light');
 
   if(themeToggle){
     const icon=themeToggle.querySelector('i');
