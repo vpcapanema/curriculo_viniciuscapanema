@@ -604,9 +604,11 @@ a:hover{color:var(--accent);opacity:.92}
 <link rel="stylesheet" href="./static/publication-cards.css?v=4">
 <link rel="stylesheet" href="./static/cv-system-deck.css?v=4">
 <script src="./static/cv-system-deck.js?v=1" defer></script>
+<link rel="stylesheet" href="./static/cv-vpc-menu.css?v=1">
+<script src="./static/cv-vpc-menu.js?v=1" defer></script>
 </head>
 <body>
-  <nav class="nav">
+  <nav class="nav cv-vpc-navbar">
     <div class="nav-inner">
       <a href="#" class="logo">
         <span class="logo-name">Vinicius Capanema</span>
@@ -617,7 +619,30 @@ a:hover{color:var(--accent);opacity:.92}
         </span>
       </a>
       <div class="nav-actions">
-        <a class="btn" href="./portfolio-en.html">Portfolio</a>
+        <div class="cv-menu-area" data-cv-menu>
+        <button type="button" class="cv-menu-toggle" aria-expanded="false" aria-controls="cv-menu-panel" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+          <span class="cv-menu-label" aria-hidden="true">Menu</span>
+          <span class="cv-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+        <div class="cv-menu-panel" id="cv-menu-panel" role="navigation" aria-label="Additional navigation" data-open="false" aria-hidden="true" inert>
+          <ul>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><a href="./portfolio-en.html">Portfolio</a><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-portfolio" aria-label="Show Portfolio"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-portfolio" data-open="false" aria-hidden="true" inert>
+            <li><a href="#app-sigma-pli">SIGMA-PLI</a></li>
+            <li><a href="#app-sicard">SICARD</a></li>
+            <li><a href="#app-pli-hazardtrack">PLI-HazardTrack</a></li>
+            <li><a href="#app-fad-stats">FAD-Stats</a></li>
+            <li><a href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html">AHP Interactive Calculator</a></li>
+          </ul></li>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><button type="button" class="cv-menu-page-title" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact">Contact</button><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact" aria-label="Show Contact"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-contact" data-open="false" aria-hidden="true" inert>
+            <li><a href="https://www.linkedin.com/in/viniciuscapanema/">LinkedIn</a></li>
+            <li><a href="https://lattes.cnpq.br/4908905634731966">Lattes</a></li>
+            <li><a href="./assets/docs/Curriculo_Vinicius_Capanema_EN_2025.pdf" download>Download CV (PDF)</a></li>
+          </ul></li>
+          </ul>
+        </div>
+      </div>
         <a class="btn" href="./index.html" title="Versão em Português"><i class="bi bi-globe"></i> PT</a>
         <button type="button" class="btn" id="themeToggle" aria-label="Toggle light/dark theme"><i class="bi bi-moon-stars-fill"></i></button>
       </div>
@@ -850,6 +875,10 @@ a:hover{color:var(--accent);opacity:.92}
         </div>
 
         <section class="card tech-card cv-system-section" id="technology-projects" data-system-carousel>
+          <span class="cv-project-target" id="app-fad-stats" data-project-index="3" aria-hidden="true"></span>
+          <span class="cv-project-target" id="app-pli-hazardtrack" data-project-index="2" aria-hidden="true"></span>
+          <span class="cv-project-target" id="app-sicard" data-project-index="1" aria-hidden="true"></span>
+          <span class="cv-project-target" id="app-sigma-pli" data-project-index="0" aria-hidden="true"></span>
           <h2 class="mb-16">Technology projects</h2>
           <p class="cv-system-kicker">Explore the applications</p>
           <div class="cv-system-stage">
@@ -1233,7 +1262,7 @@ a:hover{color:var(--accent);opacity:.92}
 <div class="vpc-band vpc-institutional vpc-dark">
 <section class="section reveal">
     <div class="card mb-24">
-      <h2 class="mb-16">VPC-WEBSISTEMAS E GEOINFORMAÇÃO</h2>
+      <h2 class="mb-16"><a class="cv-vpc-brand-link" href="https://vpc-websistemas.com.br/">VPC-WEBSISTEMAS E GEOINFORMAÇÃO</a></h2>
       <p><strong>Inteligência em geoprocessamento e sensoriamento remoto.</strong></p>
       <p><strong>Founder, CEO, and Technical Lead</strong> of VPC-WEBSISTEMAS E GEOINFORMAÇÃO, a company specializing in transforming geospatial data into strategic decisions. The company develops <strong>integrated geoprocessing, remote-sensing, and data-analytics solutions</strong> for infrastructure, environmental management, and sustainability.</p>
       <p>With a focus on <strong>cloud technologies</strong> and <strong>scalable data architectures</strong>, VPC-WEBSISTEMAS E GEOINFORMAÇÃO delivers territorial monitoring systems, environmental impact analysis, predictive modeling, and interactive dashboards — connecting raw data to actionable insights for decision-makers.</p>
@@ -1270,7 +1299,7 @@ a:hover{color:var(--accent);opacity:.92}
       <a class="btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false"><i class="bi bi-arrow-up"></i> Back to Top</a>
     </div>
     Electronic curriculum vitae of Vinicius Capanema<br>
-    Designed and developed by VPC-WEBSISTEMAS E GEOINFORMAÇÃO 2025
+    Designed and developed by <a class="cv-vpc-brand-link" href="https://vpc-websistemas.com.br/">VPC-WEBSISTEMAS E GEOINFORMAÇÃO</a> 2025
   </footer>
 
 <script>
@@ -1362,7 +1391,7 @@ function exportToPDF(){
   const fileName = lang === 'en' 
     ? 'Curriculo_Vinicius_Capanema_EN_2025.pdf'
     : 'Curriculo_Vinicius_Capanema_2025.pdf';
-  const pdfUrl = `/assets/docs/${fileName}`;
+  const pdfUrl = `./assets/docs/${fileName}`;
   
   // Create link and trigger download
   const link = document.createElement('a');
