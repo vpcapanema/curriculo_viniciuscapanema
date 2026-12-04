@@ -8,30 +8,27 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400..800&amp;family=Inter:wght@400..800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./static/bootstrap-icons.min.css">
 <style>
 /* Fallback fonts e ícones se CDN estiver indisponível */
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;src:local('Montserrat'),local('Montserrat-Regular'),sans-serif}
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;src:local('Montserrat Medium'),local('Montserrat-Medium'),sans-serif}
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;src:local('Montserrat SemiBold'),local('Montserrat-SemiBold'),sans-serif}
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;src:local('Montserrat Bold'),local('Montserrat-Bold'),sans-serif}
 </style>
 <style>
 /* ===== V08 Web Layout — editorial atlas ===== */
 :root{
-  --bg:#081419;
-  --bg-soft:#10262d;
-  --fg:#e7f1ee;
-  --muted:#9bb7b0;
-  --surface:#102127;
-  --surface-2:#0c1b20;
-  --line:#214149;
-  --accent:#e77b3a;
-  --accent-dark:#b14d1d;
-  --accent-2:#57b8a1;
-  --accent-light:#ffd4b5;
-  --ring:rgba(231,123,58,.25);
+  --bg:#071B45;
+  --bg-soft:#102C4C;
+  --fg:#EAF3F8;
+  --muted:#A9C1CC;
+  --surface:#10274A;
+  --surface-2:#132F45;
+  --line:#2C4F67;
+  --accent:#58D4EE;
+  --accent-dark:#12477A;
+  --button-accent:#17638A;
+  --accent-2:#B9D868;
+  --accent-light:#477387;
+  --ring:rgba(37,165,202,.25);
   --radius:12px;
   --radius-lg:20px;
   --shadow:0 8px 20px rgba(0,0,0,.28);
@@ -39,46 +36,48 @@
 }
 
 :root.dark{
-  --bg:#081419;
-  --bg-soft:#10262d;
-  --fg:#e7f1ee;
-  --muted:#9bb7b0;
-  --surface:#102127;
-  --surface-2:#0c1b20;
-  --line:#214149;
-  --accent:#e77b3a;
-  --accent-dark:#b14d1d;
-  --accent-2:#57b8a1;
-  --accent-light:#ffd4b5;
-  --ring:rgba(231,123,58,.25);
+  --bg:#071B45;
+  --bg-soft:#102C4C;
+  --fg:#EAF3F8;
+  --muted:#A9C1CC;
+  --surface:#10274A;
+  --surface-2:#132F45;
+  --line:#2C4F67;
+  --accent:#58D4EE;
+  --accent-dark:#12477A;
+  --button-accent:#17638A;
+  --accent-2:#B9D868;
+  --accent-light:#477387;
+  --ring:rgba(37,165,202,.25);
 }
 
 :root.light{
-  --bg:#f3f0e7;
-  --bg-soft:#ece6d9;
-  --fg:#202831;
-  --muted:#59626d;
-  --surface:#fffdf8;
-  --surface-2:#f7f1e5;
-  --line:#d6cec0;
-  --accent:#c76329;
-  --accent-dark:#9c4f24;
-  --accent-2:#1b7b6a;
-  --accent-light:#ffe2cf;
-  --ring:rgba(199,99,41,.2);
-  --shadow:0 6px 18px rgba(35,30,21,.12);
-  --shadow-lg:0 18px 40px rgba(35,30,21,.18);
+  --bg:#F2F7FA;
+  --bg-soft:#E7F0ED;
+  --fg:#102B43;
+  --muted:#435E69;
+  --surface:#FCFEFF;
+  --surface-2:#EBF4EF;
+  --line:#C8D9D9;
+  --accent:#125B86;
+  --accent-dark:#071B45;
+  --button-accent:#125B86;
+  --accent-2:#225B43;
+  --accent-light:#B5D8E2;
+  --ring:rgba(18,91,134,.2);
+  --shadow:0 6px 18px rgba(7,27,69,.12);
+  --shadow-lg:0 18px 40px rgba(7,27,69,.18);
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 
 body{
-  font:16px/1.72 "Montserrat",system-ui,sans-serif;
+  font:16px/1.72 "Inter",system-ui,sans-serif;
   color:var(--fg);
   background:
-    radial-gradient(circle at 8% 15%, rgba(231,123,58,.14), transparent 26%),
-    radial-gradient(circle at 88% 6%, rgba(87,184,161,.16), transparent 30%),
+    radial-gradient(circle at 8% 15%, rgba(37,165,202,.14), transparent 26%),
+    radial-gradient(circle at 88% 6%, rgba(99,156,96,.16), transparent 30%),
     linear-gradient(165deg, var(--bg) 0%, var(--bg-soft) 100%);
   min-height:100vh;
 }
@@ -110,7 +109,7 @@ body::after{
   background:var(--accent-2);
 }
 
-h1,h2,h3{font-family:"Montserrat",system-ui,sans-serif;font-weight:700;line-height:1.18;letter-spacing:.01em}
+h1,h2,h3{font-family:"Exo 2",system-ui,sans-serif;font-weight:700;line-height:1.18;letter-spacing:.01em}
 a{color:var(--accent-2);text-decoration:none;transition:color .2s ease,opacity .2s ease}
 a:hover{color:var(--accent);opacity:.92}
 
@@ -207,11 +206,11 @@ a:hover{color:var(--accent);opacity:.92}
 
 .btn-primary{
   border-color:transparent;
-  background:linear-gradient(120deg, var(--accent-dark), var(--accent));
+  background:linear-gradient(120deg, var(--accent-dark), var(--button-accent));
   color:#fff;
 }
 
-.btn-primary:hover{background:linear-gradient(120deg, #8f3d17, var(--accent-dark))}
+.btn-primary:hover{background:linear-gradient(120deg, #173A31, var(--accent-dark))}
 
 /* Contact modal */
 .contact-modal{
@@ -328,7 +327,7 @@ a:hover{color:var(--accent);opacity:.92}
   right:-50px;
   top:-52px;
   border-radius:50%;
-  background:radial-gradient(circle at center, rgba(231,123,58,.5), transparent 68%);
+  background:radial-gradient(circle at center, rgba(37,165,202,.5), transparent 68%);
 }
 
 .hero-text h1{font-size:clamp(1.8rem,4.8vw,3.2rem);margin-bottom:14px;font-weight:900}
@@ -349,7 +348,7 @@ a:hover{color:var(--accent);opacity:.92}
   margin:16px 0 24px;
   font-size:13px;
   opacity:.9;
-  background:linear-gradient(165deg, var(--surface-2), rgba(87,184,161,.08));
+  background:linear-gradient(165deg, var(--surface-2), rgba(99,156,96,.08));
   padding:12px 16px;
   border-radius:12px;
   border:1px solid var(--line);
@@ -386,7 +385,7 @@ a:hover{color:var(--accent);opacity:.92}
   display:grid;
   place-items:center;
   background:
-    linear-gradient(140deg, rgba(87,184,161,.26), transparent 45%),
+    linear-gradient(140deg, rgba(99,156,96,.26), transparent 45%),
     linear-gradient(170deg, var(--surface), var(--surface-2));
 }
 
@@ -607,7 +606,7 @@ a:hover{color:var(--accent);opacity:.92}
   padding:12px;
   border:1px solid var(--line);
   border-radius:18px;
-  background:linear-gradient(165deg, rgba(87,184,161,.12), var(--surface-2));
+  background:linear-gradient(165deg, rgba(99,156,96,.12), var(--surface-2));
   box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
 }
 
