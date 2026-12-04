@@ -209,8 +209,11 @@ a:hover{color:var(--accent);opacity:.92}
 <link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 <link rel="stylesheet" href="./static/cv-vpc-header.css?v=1">
 <script src="./static/cv-vpc-header.js?v=1" defer></script>
+<link rel="stylesheet" href="./static/cv-system-deck.css?v=4">
+<link rel="stylesheet" href="./static/cv-atlas.css?v=1">
+<script src="./static/cv-atlas-deck.js?v=1" defer></script>
 </head>
-<body>
+<body class="cv-atlas-portfolio" id="inicio">
   <nav class="nav cv-vpc-header">
     <div class="nav-inner">
       <a href="https://www.vpc-websistemas.com.br/" class="logo" aria-label="VPC-WEBSISTEMAS E GEOINFORMAÇÃO — Inteligência em geoprocessamento e sensoriamento remoto">
@@ -252,7 +255,7 @@ a:hover{color:var(--accent);opacity:.92}
   <main>
 <div class="vpc-band vpc-light">
     <div class="container">
-    <section class="container">
+    <section class="container" id="solucoes">
       <h2 class="section-title">Production Solutions</h2>
       <section class="filters reveal">
         <button class="filter-pill active" data-filter="all">All Projects</button>
@@ -265,228 +268,166 @@ a:hover{color:var(--accent);opacity:.92}
       </section>
     </section>
 
-    <div class="masonry" id="projectGrid">
-      <div class="masonry-item reveal" data-category="acidentes operacional">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-shield-check"></i></div>
-          <h3>SIGMA-PLI</h3>
-          <p class="desc">Integrated Management, Monitoring, and Technical Support System for PLI/SP — central access platform for SIGMA solutions in accident management and PLI Logistics and Infrastructure Program indicators. Institutional portal with role-based authentication and integration with the PLI Hub web application ecosystem.</p>
-          <div class="tags">
-            <span class="tag">SIGMA-PLI</span>
-            <span class="tag">Management</span>
-            <span class="tag">Monitoring</span>
-            <span class="tag">PLI-SP</span>
-          </div>
-          <a class="project-link" href="https://56.125.163.194/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+    <section class="cv-system-section cv-atlas-gallery" id="projectGrid" data-portfolio-deck aria-label="Applications gallery">
+      <div class="cv-system-stage">
+        <div class="cv-system-deck" id="portfolio-cards">
+        <article class="cv-system-card cv-atlas-card" data-project="sigma-pli" data-category="acidentes operacional" id="projeto-sigma-pli">
+          <h3 class="cv-system-name"><img src="./static/systems/sigma-pli-sem-margem.svg" alt="" width="40" height="40" decoding="async"><span>SIGMA-PLI</span></h3>
+          <span class="cv-system-media"><img src="./static/systems/sigma-plataforma.webp" alt="Interface of SIGMA-PLI" width="640" height="360" decoding="async"></span>
+          <span class="cv-system-intro">
+                    <span class="cv-system-category">Data governance</span>
+                    <span class="cv-system-desc">Brings together datasets and metadata, publishes WebGIS maps and connects documents, deliverables and institutions in a graph.</span>
+                  </span>
+                  <span class="cv-system-metrics">
+                    <span class="cv-system-metric-title">In figures</span>
+                    <span class="cv-system-numbers"><span><strong>9</strong><small>active modules¹</small></span><span><strong>2</strong><small>OGC map standards</small></span></span>
+                    <span class="cv-system-source">¹ System inventory: 9 active and 1 partial. WMS and WFS standards.</span>
+                  </span>
+          <div class="cv-system-card-foot"><a href="https://56.125.163.194/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>01 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="operacional cloud">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-activity"></i></div>
-          <h3>SIGMA FAD-Stats</h3>
-          <p class="desc">Web application for dynamic data analysis within the SIGMA/PLI ecosystem, focused on analytical interpretation, operational queries, and structured information navigation.</p>
-          <div class="tags">
-            <span class="tag">FAD-Stats</span>
-            <span class="tag">Analytics</span>
-            <span class="tag">SIGMA/PLI</span>
-            <span class="tag">Web App</span>
-          </div>
-          <a class="project-link" href="https://56.125.163.194/fad-stats/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="sicard" data-category="ahp operacional" id="projeto-sicard">
+          <h3 class="cv-system-name"><img src="./static/systems/sicard-sem-margem.webp" alt="" width="40" height="40" decoding="async"><span>SICARD</span></h3>
+          <span class="cv-system-media"><img src="./static/systems/sicard-home.webp" alt="Interface of SICARD" width="640" height="360" decoding="async"></span>
+          <span class="cv-system-intro">
+                    <span class="cv-system-category">Decision support</span>
+                    <span class="cv-system-desc">Registers and prioritizes infrastructure proposals using multi-criteria analysis, expert judgments and territorial data.</span>
+                  </span>
+                  <span class="cv-system-metrics">
+                    <span class="cv-system-metric-title">In figures</span>
+                    <span class="cv-system-numbers"><span><strong>645</strong><small>São Paulo municipalities</small></span><span><strong>18</strong><small>combined datasets</small></span></span>
+                    <span class="cv-system-source">Coverage of the 18 combined datasets in the municipal catalogue.</span>
+                  </span>
+          <div class="cv-system-card-foot"><a href="./index-en.html#app-sicard" class="cv-atlas-open">View project <span aria-hidden="true">↗</span></a><span>02 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="ahp">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-bullseye"></i></div>
-          <h3>SIGMA — AHP Calculator 2.0</h3>
-          <p class="desc">Multi-criteria decision-support tool based on Saaty's Analytic Hierarchy Process (AHP), with a guided five-step workflow: criteria selection and naming, pairwise comparisons, automatic weight calculation, and consistency ratio (CR) validation. SIGMA-PLI interface with interactive visualizations, manual or matrix upload input, and export to PDF, CSV, and XLSX.</p>
-          <div class="tags">
-            <span class="tag">AHP/Saaty</span>
-            <span class="tag">SIGMA-PLI</span>
-            <span class="tag">Multi-Criteria Analysis</span>
-            <span class="tag">JavaScript</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="fad-stats" data-category="operacional cloud" id="projeto-fad-stats">
+          <h3 class="cv-system-name"><img src="./static/systems/fadstats-oficial.svg" alt="" width="40" height="40" decoding="async"><span>FAD-Stats</span></h3>
+          <span class="cv-system-media"><img src="./static/systems/fadstats-mapa-soja-2024.webp" alt="FAD-Stats map of soybean production in tonnes by state, IBGE/SIDRA 2024" width="880" height="495" decoding="async"></span>
+          <span class="cv-system-intro">
+                    <span class="cv-system-category">Territorial intelligence</span>
+                    <span class="cv-system-desc">Combines IBGE, Comex Stat/SECEX, RAIS/MTE and ANTT data in analyses, charts and maps without coding.</span>
+                  </span>
+                  <span class="cv-system-metrics">
+                    <span class="cv-system-metric-title">In figures</span>
+                    <span class="cv-system-numbers"><span><strong>21</strong><small>chart types</small></span><span><strong>6</strong><small>map types</small></span></span>
+                    <span class="cv-system-source">Visualization options in the application.</span>
+                  </span>
+          <div class="cv-system-card-foot"><a href="https://56.125.163.194/fad-stats/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>03 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="webgis operacional">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-signpost-split"></i></div>
-          <h3>PLI — Smart Router</h3>
-          <p class="desc">Intelligent router offering conventional routing (the shortest path via OSRM) and Smart routing, which avoids hazards identified in active map layers. Origins and destinations can be defined by coordinates, text search (city, address, or postal code via ViaCEP), or by clicking the Leaflet map. Routes can be exported in JSON and Shapefile formats.</p>
-          <div class="tags">
-            <span class="tag">OSRM</span>
-            <span class="tag">ViaCEP</span>
-            <span class="tag">Leaflet</span>
-            <span class="tag">Routing</span>
-          </div>
-          <a class="project-link" href="https://56.125.163.194/smart-router/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="ahp" data-category="ahp" id="projeto-ahp">
+          <h3 class="cv-system-name"><img src="./static/systems/diagram-project.svg" alt="" width="40" height="40" decoding="async"><span>Interactive AHP Calculator</span></h3>
+          <span class="cv-system-media"><img src="./static/systems/ahp-comparacao-pareada.webp" alt="AHP form: Road safety is rated 3 against Environmental impact" width="720" height="405" decoding="async"></span>
+          <span class="cv-system-intro">
+                    <span class="cv-system-category">Multi-criteria analysis</span>
+                    <span class="cv-system-desc">Guides pairwise comparisons using Saaty’s method, calculates criterion weights and checks the consistency of judgments.</span>
+                  </span>
+                  <span class="cv-system-metrics">
+                    <span class="cv-system-metric-title">In figures</span>
+                    <span class="cv-system-numbers"><span><strong>5</strong><small>guided steps</small></span><span><strong>4</strong><small>export formats</small></span></span>
+                    <span class="cv-system-source">Exports PDF, CSV, JSON and XLSX.</span>
+                  </span>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>04 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="webgis operacional">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-megaphone"></i></div>
-          <h3>PLI — Reporta</h3>
-          <p class="desc">Citizen channel for reporting road incidents (potholes, flooding, crashes, blockages, roadworks, and signage problems) and submitting public feedback, with geolocation, photographs, and a public map. For the best reporting experience, access from a mobile device is recommended.</p>
-          <div class="tags">
-            <span class="tag">Mobile First</span>
+        <article class="cv-system-card cv-atlas-card" data-project="smart-router" data-category="webgis operacional" id="projeto-smart-router">
+          <h3 class="cv-system-name"><i class="bi bi-signpost-split" aria-hidden="true"></i><span>PLI — Smart Router</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-signpost-split"></i><div><span>OSRM</span><span>ViaCEP</span><span>Leaflet</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">OSRM</span><p class="cv-system-desc">Intelligent router offering conventional routing (the shortest path via OSRM) and Smart routing, which avoids hazards identified in active map layers. Origins and destinations can be defined by coordinates, text search (city, address, or postal code via ViaCEP), or by clicking the Leaflet map. Routes can be exported in JSON and Shapefile formats.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>2</strong><small>route types</small></span><span><strong>2</strong><small>export formats</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://56.125.163.194/smart-router/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>05 / 15</span></div>
+        </article>
+        <article class="cv-system-card cv-atlas-card" data-project="reporta" data-category="webgis operacional" id="projeto-reporta">
+          <h3 class="cv-system-name"><i class="bi bi-megaphone" aria-hidden="true"></i><span>PLI — Reporta</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-megaphone"></i><div><span>Mobile First</span><span>Crowdsourcing</span><span>WebGIS</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Mobile First</span><p class="cv-system-desc">Citizen channel for reporting road incidents (potholes, flooding, crashes, blockages, roadworks, and signage problems) and submitting public feedback, with geolocation, photographs, and a public map. For the best reporting experience, access from a mobile device is recommended.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Highlights</span><div class="cv-atlas-tags"><span class="tag">Mobile First</span>
             <span class="tag">Crowdsourcing</span>
             <span class="tag">WebGIS</span>
-            <span class="tag">Road Incidents</span>
-          </div>
-          <a class="project-link" href="https://56.125.163.194/pli-reporta/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+            <span class="tag">Road Incidents</span></div></div>
+          <div class="cv-system-card-foot"><a href="https://56.125.163.194/pli-reporta/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>06 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="webgis cloud operacional">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-cloud-rain-heavy"></i></div>
-          <h3>PLI — HazardTrack</h3>
-          <p class="desc">Operational monitoring of extreme climate risks on the state road network: mass movement, flooding, and fire risk (INPE RF). Integrates PPDC, MERGE/INPE rainfall, WRF forecast (CPTEC/INPE), interactive map, search tools, and 96-hour geodynamic evolution.</p>
-          <div class="tags">
-            <span class="tag">MERGE/INPE</span>
-            <span class="tag">PPDC</span>
-            <span class="tag">Climate Resilience</span>
-            <span class="tag">WebGIS</span>
-          </div>
-          <a class="project-link" href="https://56.125.163.194/pli-hazardtrack/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="hazardtrack" data-category="webgis cloud operacional" id="projeto-hazardtrack">
+          <h3 class="cv-system-name"><img src="./static/systems/hazardtrack-oficial.svg" alt="" width="40" height="40" decoding="async"><span>PLI-HazardTrack</span></h3>
+          <span class="cv-system-media"><img src="./static/systems/hazardtrack-mapa.webp" alt="Interface of PLI-HazardTrack" width="640" height="360" decoding="async"></span>
+          <span class="cv-system-intro">
+                    <span class="cv-system-category">Infrastructure resilience</span>
+                    <span class="cv-system-desc">Monitors landslide, flood and fire risk across the road network, combining maps, observed rainfall and forecasts.</span>
+                  </span>
+                  <span class="cv-system-metrics">
+                    <span class="cv-system-metric-title">In figures</span>
+                    <span class="cv-system-numbers"><span><strong>809</strong><small>monitored areas¹</small></span><span><strong>4</strong><small>analysis regions</small></span></span>
+                    <span class="cv-system-source">¹ Distinct areas in the geodynamic monitoring network.</span>
+                  </span>
+          <div class="cv-system-card-foot"><a href="https://56.125.163.194/pli-hazardtrack/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>07 / 15</span></div>
         </article>
-      </div>
-
-      <!-- Accidents & road safety -->
-
-      <div class="masonry-item reveal" data-category="acidentes webgis">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-graph-up-arrow"></i></div>
-          <h3>Infosiga SP Accidents — Exploratory Analysis</h3>
-          <p class="desc">Analytical portal integrating the Infosiga SP database (2014–2026) with the DER/SP Road Network. Consolidates 1.36 million crashes (92.3% geolocated), with Plotly dashboard, Leaflet map by road and segment, executive report, and navigation guide across temporal, demographic, and modal views.</p>
-          <div class="tags">
-            <span class="tag">Infosiga</span>
-            <span class="tag">Plotly</span>
-            <span class="tag">Leaflet</span>
-            <span class="tag">Detran-SP</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/acidentes_infosiga_analise_exploratoria/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="infosiga" data-category="acidentes webgis" id="projeto-infosiga">
+          <h3 class="cv-system-name"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><span>Infosiga SP Accidents — Exploratory Analysis</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-graph-up-arrow"></i><div><span>Infosiga</span><span>Plotly</span><span>Leaflet</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Infosiga</span><p class="cv-system-desc">Analytical portal integrating the Infosiga SP database (2014–2026) with the DER/SP Road Network. Consolidates 1.36 million crashes (92.3% geolocated), with Plotly dashboard, Leaflet map by road and segment, executive report, and navigation guide across temporal, demographic, and modal views.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>1.36M</strong><small>crash records</small></span><span><strong>92.3%</strong><small>geolocated</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/acidentes_infosiga_analise_exploratoria/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>08 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="acidentes webgis">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-car-front"></i></div>
-          <h3>DER Accidents — Exploratory Analysis</h3>
-          <p class="desc">Exploratory analysis of crashes on São Paulo state roads (2023–2025): 39,578 records, 34,324 victims, and 29 interactive charts in six categories. Includes full dashboard, compact version, executive report, access guide, and CSV data download.</p>
-          <div class="tags">
-            <span class="tag">DER/SP</span>
-            <span class="tag">Dashboard</span>
-            <span class="tag">Time Series</span>
-            <span class="tag">Risk Analysis</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/acidentes_der_analise_exploratoria/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="acidentes-der" data-category="acidentes webgis" id="projeto-acidentes-der">
+          <h3 class="cv-system-name"><i class="bi bi-car-front" aria-hidden="true"></i><span>DER Accidents — Exploratory Analysis</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-car-front"></i><div><span>DER/SP</span><span>Dashboard</span><span>Time Series</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">DER/SP</span><p class="cv-system-desc">Exploratory analysis of crashes on São Paulo state roads (2023–2025): 39,578 records, 34,324 victims, and 29 interactive charts in six categories. Includes full dashboard, compact version, executive report, access guide, and CSV data download.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>39,578</strong><small>records</small></span><span><strong>29</strong><small>interactive charts</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/acidentes_der_analise_exploratoria/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>09 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="webgis geoprocessing">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-bezier2"></i></div>
-          <h3>State Road Network Density — SP</h3>
-          <p class="desc">Geospatial study of São Paulo's road network: 21,674 km, 4,779 segments, and 645 municipalities. Presents road-density indicators by area, population, administration, category, and urban or rural location, with municipal, IGR, and IGI breakdowns, interactive maps, and documented methodology.</p>
-          <div class="tags">
-            <span class="tag">Road Network</span>
-            <span class="tag">Indicators</span>
-            <span class="tag">DER/SP</span>
-            <span class="tag">Interactive Maps</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/densidade_de_malha/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="densidade-malha" data-category="webgis geoprocessing" id="projeto-densidade-malha">
+          <h3 class="cv-system-name"><i class="bi bi-bezier2" aria-hidden="true"></i><span>State Road Network Density — SP</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-bezier2"></i><div><span>Road Network</span><span>Indicators</span><span>DER/SP</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Road Network</span><p class="cv-system-desc">Geospatial study of São Paulo's road network: 21,674 km, 4,779 segments, and 645 municipalities. Presents road-density indicators by area, population, administration, category, and urban or rural location, with municipal, IGR, and IGI breakdowns, interactive maps, and documented methodology.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>21,674</strong><small>km of roads</small></span><span><strong>645</strong><small>municipalities</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/densidade_de_malha/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>10 / 15</span></div>
         </article>
-      </div>
-
-
-      <!-- Multi-criteria analysis & decision support -->
-      <div class="masonry-item reveal" data-category="ahp">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-bar-chart"></i></div>
-          <h3>Indicator Adherence Calculator 2.0</h3>
-          <p class="desc">PLI SIGMA system in three stages for methodological indicator assessment: minimum data sheet assembly (manual or CSV), scoring with descriptive rubrics, weights, and knockout criteria, and consolidated results with sensitivity analysis and exports. Evaluates seven analytical dimensions — conceptual proximity, causal mechanism, empirical validity, specificity, sensitivity, measurability, and cost-effectiveness.</p>
-          <div class="tags">
-            <span class="tag">Indicators</span>
-            <span class="tag">CSV Upload</span>
-            <span class="tag">Rubrics</span>
-            <span class="tag">PLI SIGMA</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/calculadora_aderencia_indicadores_2_0/home.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="aderencia" data-category="ahp" id="projeto-aderencia">
+          <h3 class="cv-system-name"><i class="bi bi-bar-chart" aria-hidden="true"></i><span>Indicator Adherence Calculator 2.0</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-bar-chart"></i><div><span>Indicators</span><span>CSV Upload</span><span>Rubrics</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Indicators</span><p class="cv-system-desc">PLI SIGMA system in three stages for methodological indicator assessment: minimum data sheet assembly (manual or CSV), scoring with descriptive rubrics, weights, and knockout criteria, and consolidated results with sensitivity analysis and exports. Evaluates seven analytical dimensions — conceptual proximity, causal mechanism, empirical validity, specificity, sensitivity, measurability, and cost-effectiveness.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>3</strong><small>stages</small></span><span><strong>7</strong><small>analytical dimensions</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/calculadora_aderencia_indicadores_2_0/home.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>11 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="ahp geoprocessing">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-sign-turn-right"></i></div>
-          <h3>Road Jurisdictionalization DER/SP</h3>
-          <p class="desc">Methodological decision-support tool for the jurisdictionalization of road elements under DER/SP. Analyzes 1,247 roads using AHP with environmental, socioeconomic, and territorial integration criteria. Generates spatial favorability (IFM), socioeconomic (IFS), and infrastructure quality (IQI) indicators.</p>
-          <div class="tags">
-            <span class="tag">AHP</span>
-            <span class="tag">Geoprocessing</span>
-            <span class="tag">Infrastructure</span>
-            <span class="tag">DER/SP</span>
-          </div>
-          <a class="project-link" href="https://vpcapanema.github.io/estadualizacao-der/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+        <article class="cv-system-card cv-atlas-card" data-project="estadualizacao" data-category="ahp geoprocessing" id="projeto-estadualizacao">
+          <h3 class="cv-system-name"><i class="bi bi-sign-turn-right" aria-hidden="true"></i><span>Road Jurisdictionalization DER/SP</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-sign-turn-right"></i><div><span>AHP</span><span>Geoprocessing</span><span>Infrastructure</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">AHP</span><p class="cv-system-desc">Methodological decision-support tool for the jurisdictionalization of road elements under DER/SP. Analyzes 1,247 roads using AHP with environmental, socioeconomic, and territorial integration criteria. Generates spatial favorability (IFM), socioeconomic (IFS), and infrastructure quality (IQI) indicators.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Metrics</span><div class="cv-system-numbers"><span><strong>1,247</strong><small>roads analyzed</small></span><span><strong>3</strong><small>decision indicators</small></span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/estadualizacao-der/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>12 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="cloud geoprocessing">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-triangle"></i></div>
-          <h3>FAD-Slope (Google Earth Engine)</h3>
-          <p class="desc">Geospatial application powered by Google Earth Engine for large-scale terrain slope analysis and visualization. Utilizes Digital Elevation Models (DEM) for automated slope calculation, enabling identification of areas with varying topographic gradients. An essential tool for environmental studies, territorial planning, risk assessment, and infrastructure feasibility analysis.</p>
-          <div class="tags">
-            <span class="tag">Google Earth Engine</span>
+        <article class="cv-system-card cv-atlas-card" data-project="fad-slope" data-category="cloud geoprocessing" id="projeto-fad-slope">
+          <h3 class="cv-system-name"><i class="bi bi-triangle" aria-hidden="true"></i><span>FAD-Slope (Google Earth Engine)</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-triangle"></i><div><span>Google Earth Engine</span><span>DEM</span><span>Topographic Analysis</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Google Earth Engine</span><p class="cv-system-desc">Geospatial application powered by Google Earth Engine for large-scale terrain slope analysis and visualization. Utilizes Digital Elevation Models (DEM) for automated slope calculation, enabling identification of areas with varying topographic gradients. An essential tool for environmental studies, territorial planning, risk assessment, and infrastructure feasibility analysis.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Highlights</span><div class="cv-atlas-tags"><span class="tag">Google Earth Engine</span>
             <span class="tag">DEM</span>
             <span class="tag">Topographic Analysis</span>
-            <span class="tag">Cloud Computing</span>
-          </div>
-          <a class="project-link" href="https://ee-viniciuspradocapanema.projects.earthengine.app/view/fad-slope" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+            <span class="tag">Cloud Computing</span></div></div>
+          <div class="cv-system-card-foot"><a href="https://ee-viniciuspradocapanema.projects.earthengine.app/view/fad-slope" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>13 / 15</span></div>
         </article>
-      </div>
-
-      <div class="masonry-item reveal" data-category="operacional geoprocessing">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-clipboard-data"></i></div>
-          <h3>Shipper Interview Form</h3>
-          <p class="desc">Structured web system for collecting and characterizing freight logistics data in the State of São Paulo. Captures information on products, origins, destinations, transport modes, costs, and decision factors (cost, time, reliability, safety, capacity). Includes modal sensitivity analysis, data validation, and JSON export for downstream processing.</p>
-          <div class="tags">
-            <span class="tag">Logistics</span>
+        <article class="cv-system-card cv-atlas-card" data-project="embarcadores" data-category="operacional geoprocessing" id="projeto-embarcadores">
+          <h3 class="cv-system-name"><i class="bi bi-clipboard-data" aria-hidden="true"></i><span>Shipper Interview Form</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-clipboard-data"></i><div><span>Logistics</span><span>Data Collection</span><span>Modal Analysis</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Logistics</span><p class="cv-system-desc">Structured web system for collecting and characterizing freight logistics data in the State of São Paulo. Captures information on products, origins, destinations, transport modes, costs, and decision factors (cost, time, reliability, safety, capacity). Includes modal sensitivity analysis, data validation, and JSON export for downstream processing.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Highlights</span><div class="cv-atlas-tags"><span class="tag">Logistics</span>
             <span class="tag">Data Collection</span>
             <span class="tag">Modal Analysis</span>
-            <span class="tag">JavaScript</span>
-          </div>
-          <a class="project-link" href="https://formulario-entrevista-embarcadores.onrender.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Launch Application</a>
+            <span class="tag">JavaScript</span></div></div>
+          <div class="cv-system-card-foot"><a href="https://formulario-entrevista-embarcadores.onrender.com/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>14 / 15</span></div>
         </article>
-      </div>
-
-      <!-- Consulting -->
-      <div class="masonry-item reveal" data-category="cloud">
-        <article class="project">
-          <div class="project-icon"><i class="bi bi-lightbulb"></i></div>
-          <h3>Custom Solutions & Consulting</h3>
-          <p class="desc">Beyond our ready-made solutions, we offer custom development of geospatial applications, tailored multi-criteria analyses, data pipeline architecture, and consulting in geoprocessing technologies. Partner with us to transform your territorial challenges into scalable and transparent solutions.</p>
-          <div class="tags">
-            <span class="tag">Custom Development</span>
+        <article class="cv-system-card cv-atlas-card" data-project="consultoria" data-category="cloud" id="projeto-consultoria">
+          <h3 class="cv-system-name"><i class="bi bi-lightbulb" aria-hidden="true"></i><span>Custom Solutions & Consulting</span></h3>
+          <div class="cv-system-media cv-atlas-art" aria-hidden="true"><span>PROJECT OVERVIEW</span><i class="bi bi-lightbulb"></i><div><span>Custom Development</span><span>Consulting</span><span>Architecture</span></div></div>
+          <div class="cv-system-intro"><span class="cv-system-category">Custom Development</span><p class="cv-system-desc">Beyond our ready-made solutions, we offer custom development of geospatial applications, tailored multi-criteria analyses, data pipeline architecture, and consulting in geoprocessing technologies. Partner with us to transform your territorial challenges into scalable and transparent solutions.</p></div><div class="cv-system-metrics"><span class="cv-system-metric-title">Highlights</span><div class="cv-atlas-tags"><span class="tag">Custom Development</span>
             <span class="tag">Consulting</span>
             <span class="tag">Architecture</span>
-            <span class="tag">Support</span>
-          </div>
-          <a class="project-link" href="./index-en.html#contact"><i class="bi bi-chat-dots"></i> Request a Quote</a>
+            <span class="tag">Support</span></div></div>
+          <div class="cv-system-card-foot"><a href="https://vpc-websistemas.com.br/contato" class="cv-atlas-open">Request a quote <span aria-hidden="true">↗</span></a><span>15 / 15</span></div>
         </article>
+        </div>
+        <button class="cv-system-step" type="button" data-step="-1" aria-label="Previous application" aria-controls="portfolio-cards">‹</button>
+        <button class="cv-system-step" type="button" data-step="1" aria-label="Next application" aria-controls="portfolio-cards">›</button>
       </div>
-    </div>
+      <div class="cv-system-toolbar"><div class="cv-system-dots" role="group" aria-label="Select an application">
+        <button type="button" class="cv-system-dot" data-project-select="sigma-pli" aria-label="SIGMA-PLI" aria-pressed="true" title="SIGMA-PLI"></button><button type="button" class="cv-system-dot" data-project-select="sicard" aria-label="SICARD" aria-pressed="false" title="SICARD"></button><button type="button" class="cv-system-dot" data-project-select="fad-stats" aria-label="FAD-Stats" aria-pressed="false" title="FAD-Stats"></button><button type="button" class="cv-system-dot" data-project-select="ahp" aria-label="Interactive AHP Calculator" aria-pressed="false" title="Interactive AHP Calculator"></button><button type="button" class="cv-system-dot" data-project-select="smart-router" aria-label="PLI — Smart Router" aria-pressed="false" title="PLI — Smart Router"></button><button type="button" class="cv-system-dot" data-project-select="reporta" aria-label="PLI — Reporta" aria-pressed="false" title="PLI — Reporta"></button><button type="button" class="cv-system-dot" data-project-select="hazardtrack" aria-label="PLI-HazardTrack" aria-pressed="false" title="PLI-HazardTrack"></button><button type="button" class="cv-system-dot" data-project-select="infosiga" aria-label="Infosiga SP Accidents — Exploratory Analysis" aria-pressed="false" title="Infosiga SP Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="acidentes-der" aria-label="DER Accidents — Exploratory Analysis" aria-pressed="false" title="DER Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="densidade-malha" aria-label="State Road Network Density — SP" aria-pressed="false" title="State Road Network Density — SP"></button><button type="button" class="cv-system-dot" data-project-select="aderencia" aria-label="Indicator Adherence Calculator 2.0" aria-pressed="false" title="Indicator Adherence Calculator 2.0"></button><button type="button" class="cv-system-dot" data-project-select="estadualizacao" aria-label="Road Jurisdictionalization DER/SP" aria-pressed="false" title="Road Jurisdictionalization DER/SP"></button><button type="button" class="cv-system-dot" data-project-select="fad-slope" aria-label="FAD-Slope (Google Earth Engine)" aria-pressed="false" title="FAD-Slope (Google Earth Engine)"></button><button type="button" class="cv-system-dot" data-project-select="embarcadores" aria-label="Shipper Interview Form" aria-pressed="false" title="Shipper Interview Form"></button><button type="button" class="cv-system-dot" data-project-select="consultoria" aria-label="Custom Solutions &amp; Consulting" aria-pressed="false" title="Custom Solutions &amp; Consulting"></button>
+      </div></div>
+      <p class="cv-atlas-position" role="status" aria-live="polite"></p>
+    </section>
 
     
     </div>
   </div>
 <div class="vpc-band vpc-territory vpc-dark">
-    <div class="container"><section class="panel reveal mt-40">
+    <div class="container"><section class="panel reveal mt-40" id="tecnologias">
       <h2>Technologies & Competencies</h2>
       <div class="tech-tags">
         <span class="tag">Multi-Criteria Analysis (AHP)</span>
@@ -545,14 +486,35 @@ a:hover{color:var(--accent);opacity:.92}
 </div>
   </main>
 
-  <div class="vpc-band vpc-light vpc-return">
-<div class="footer-action">
-      <a class="btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false"><i class="bi bi-arrow-up"></i> Back to Top</a>
+  <footer class="cv-vpc-footer" id="rodape">
+    <img class="cv-footer-watermark" src="./static/brand/footer/satelite-branco.png" alt="" aria-hidden="true" width="128" height="128" loading="lazy">
+    <div class="cv-footer-shell cv-footer-top">
+      <div class="cv-footer-identity">
+        <a class="cv-footer-brand" href="https://vpc-websistemas.com.br/">
+          <img src="./static/brand/footer/satelite-branco.png" alt="" width="52" height="52" loading="lazy">
+          <span><strong>VPC-WEBSISTEMAS E GEOINFORMAÇÃO</strong><small>Geospatial intelligence and remote sensing.</small></span>
+        </a>
+        <p class="cv-footer-place">Institutional portfolio · São Paulo, Brazil</p>
+      </div>
+      <nav class="cv-footer-col" aria-label="Navigation">
+        <h3><img src="./static/brand/footer/satelite-verde.png" alt="" width="17" height="17" loading="lazy"> Navigation</h3>
+        <a href="#">Back to top</a>
+        <a href="#solucoes">Applications</a>
+        <a href="#tecnologias">Technologies</a>
+        <a href="./index-en.html">Online CV</a>
+      </nav>
+      <div class="cv-footer-col">
+        <h3><img src="./static/brand/footer/monitor-verde.png" alt="" width="17" height="17" loading="lazy"> Contact</h3>
+        <a href="https://vpc-websistemas.com.br/contato">Business inquiries</a>
+        <a href="mailto:comercial@vpc-websistemas.com.br">comercial@vpc-websistemas.com.br</a>
+        <a href="https://www.linkedin.com/in/viniciuscapanema/">LinkedIn</a>
+        <a href="https://vpc-websistemas.com.br/privacidade">Privacy Policy</a>
+      </div>
     </div>
-  </div>
-  <footer class="footer">
-    Institutional portfolio of VPC-WEBSISTEMAS E GEOINFORMAÇÃO<br>
-    Founded and led by Vinicius Capanema · 2025
+    <div class="cv-footer-shell cv-footer-legal">
+      <span>Institutional portfolio · Developed by VPC</span>
+      <span>© 2026 · All rights reserved.</span>
+    </div>
   </footer>
 
 <script>
@@ -613,18 +575,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0.1});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-  const filters=document.querySelectorAll('.filter-pill');
-  const items=document.querySelectorAll('.masonry-item');
-  filters.forEach(f=>{
-    f.addEventListener('click',()=>{
-      filters.forEach(x=>x.classList.remove('active'));
-      f.classList.add('active');
-      const cat=f.dataset.filter;
-      items.forEach(item=>{
-        item.style.display=(cat==='all' || item.dataset.category.includes(cat)) ? 'block' : 'none';
-      });
-    });
-  });
+
 });
 </script>
 

@@ -812,8 +812,9 @@ a:hover{color:var(--accent);opacity:.92}
 <script src="./static/cv-vpc-menu.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-vpc-header.css?v=1">
 <script src="./static/cv-vpc-header.js?v=1" defer></script>
+<link rel="stylesheet" href="./static/cv-atlas.css?v=1">
 </head>
-<body>
+<body class="cv-atlas-resume" id="inicio">
   <nav class="nav cv-vpc-navbar cv-vpc-header">
     <div class="nav-inner">
       <a href="#" class="logo">
@@ -1521,12 +1522,35 @@ a:hover{color:var(--accent);opacity:.92}
   </section>
   </div>
 
-  <footer class="footer">
-    <div class="footer-action">
-      <a class="btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false"><i class="bi bi-arrow-up"></i> Voltar ao Topo</a>
+  <footer class="cv-vpc-footer" id="rodape">
+    <img class="cv-footer-watermark" src="./static/brand/footer/satelite-branco.png" alt="" aria-hidden="true" width="128" height="128" loading="lazy">
+    <div class="cv-footer-shell cv-footer-top">
+      <div class="cv-footer-identity">
+        <a class="cv-footer-brand" href="https://vpc-websistemas.com.br/">
+          <img src="./static/brand/footer/satelite-branco.png" alt="" width="52" height="52" loading="lazy">
+          <span><strong>VPC-WEBSISTEMAS E GEOINFORMAÇÃO</strong><small>Inteligência em geoprocessamento e sensoriamento remoto.</small></span>
+        </a>
+        <p class="cv-footer-place">Vinicius do Prado Capanema · São Paulo, SP</p>
+      </div>
+      <nav class="cv-footer-col" aria-label="Navegação">
+        <h3><img src="./static/brand/footer/satelite-verde.png" alt="" width="17" height="17" loading="lazy"> Navegação</h3>
+        <a href="#">Voltar ao topo</a>
+        <a href="#projetos-sistemas">Projetos</a>
+        <a href="./portfolio.html">Portfólio</a>
+        <a href="./assets/docs/Curriculo_Vinicius_Capanema_2025.pdf" download>Baixar currículo em PDF</a>
+      </nav>
+      <div class="cv-footer-col">
+        <h3><img src="./static/brand/footer/monitor-verde.png" alt="" width="17" height="17" loading="lazy"> Contato</h3>
+        <a href="mailto:vpc.geoser@outlook.com">vpc.geoser@outlook.com</a>
+        <a href="https://www.linkedin.com/in/viniciuscapanema/">LinkedIn</a>
+        <a href="https://lattes.cnpq.br/4908905634731966">Lattes</a>
+        <a href="https://vpc-websistemas.com.br/privacidade">Política de Privacidade</a>
+      </div>
     </div>
-    Currículo eletrônico de Vinicius Capanema<br>
-    Desenvolvido e implementado por <a class="cv-vpc-brand-link" href="https://vpc-websistemas.com.br/">VPC-WEBSISTEMAS E GEOINFORMAÇÃO</a> 2025
+    <div class="cv-footer-shell cv-footer-legal">
+      <span>Currículo on-line · Desenvolvido pela VPC</span>
+      <span>© 2026 · Todos os direitos reservados.</span>
+    </div>
   </footer>
 
 <script>
