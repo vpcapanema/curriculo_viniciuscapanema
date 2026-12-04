@@ -602,6 +602,8 @@ a:hover{color:var(--accent);opacity:.92}
 </style>
 <link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 <link rel="stylesheet" href="./static/publication-cards.css?v=4">
+<link rel="stylesheet" href="./static/cv-system-deck.css?v=1">
+<script src="./static/cv-system-deck.js?v=1" defer></script>
 </head>
 <body>
   <nav class="nav">
@@ -847,30 +849,51 @@ a:hover{color:var(--accent);opacity:.92}
           </ul>
         </div>
 
-        <section class="card tech-card" id="technology-projects">
+        <section class="card tech-card cv-system-section" id="technology-projects" data-system-carousel>
           <h2 class="mb-16">Technology projects</h2>
-          <ul class="timeline">
-            <li class="card-item">
-              <h3>SIGMA-PLI</h3>
-              <p class="text-muted" style="margin:6px 0 0">A modular platform for the São Paulo Logistics and Infrastructure Plan (PLI/SP 2050) that brings together applications, geospatial datasets and indicators for transport infrastructure management and monitoring.</p>
-            </li>
-            <li class="card-item">
-              <h3>SICARD</h3>
-              <p class="text-muted" style="margin:6px 0 0">A decision-support system for registering and ranking infrastructure demands. It organizes plans, programs and projects and supports prioritization through multicriteria analysis.</p>
-            </li>
-            <li class="card-item">
-              <h3>HazardTrack</h3>
-              <p class="text-muted" style="margin:6px 0 0">A hazard monitoring application for São Paulo’s state road network. It combines observed and forecast rainfall, incident records and fire hotspot data to track the risks of flooding, landslides and wildfires.</p>
-            </li>
-            <li class="card-item">
-              <h3>FAD Stats</h3>
-              <p class="text-muted" style="margin:6px 0 0">An exploratory data analysis application in the SIGMA-PLI ecosystem. It supports querying, filtering and exploring patterns in infrastructure and transport datasets.</p>
-            </li>
-            <li class="card-item padding-0">
-              <h3><a href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html" rel="noopener">Interactive AHP Calculator</a></h3>
-              <p class="text-muted" style="margin:6px 0 0">A decision-support tool that guides pairwise comparisons, calculates criterion weights and checks judgment consistency. Users can enter comparisons manually or import a matrix.</p>
-            </li>
-          </ul>
+          <p class="cv-system-kicker">Explore the applications</p>
+          <div class="cv-system-deck" aria-label="Explore the applications">
+                <button class="cv-system-card" type="button" data-card="0">
+                  <span class="cv-system-name"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M13 13h4m-4 3h3"/></svg>SIGMA-PLI</span>
+                  <span class="cv-system-numbers"><span><strong>10</strong><small>modules in the architecture</small></span><span><strong>3</strong><small>core areas: catalog, WebGIS and graph</small></span></span>
+                  <span class="cv-system-desc">A single PLI/SP 2050 platform for connected catalogs, maps and data.</span>
+                </button>
+                <button class="cv-system-card" type="button" data-card="1">
+                  <span class="cv-system-name"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h10M8 18h7M3 6h1m-1 6h1m-1 6h1"/></svg>SICARD</span>
+                  <span class="cv-system-numbers"><span><strong>4</strong><small>prioritization stages</small></span><span><strong>3</strong><small>levels: plan, program and project</small></span></span>
+                  <span class="cv-system-desc">Registering and prioritizing infrastructure demands through multicriteria analysis.</span>
+                </button>
+                <button class="cv-system-card" type="button" data-card="2">
+                  <span class="cv-system-name"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2.5 20h19L12 3Zm0 6v4m0 3v.2"/></svg>HazardTrack</span>
+                  <span class="cv-system-numbers"><span><strong>10 min</strong><small>update interval</small></span><span><strong>24 h / 6 h</strong><small>landslide / flood forecast horizons</small></span></span>
+                  <span class="cv-system-desc">Rainfall, incidents and hazard forecasts for the state road network.</span>
+                </button>
+                <button class="cv-system-card" type="button" data-card="3">
+                  <span class="cv-system-name"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 15l4-5 3 2 5-6"/></svg>FAD Stats</span>
+                  <span class="cv-system-numbers"><span><strong>21</strong><small>chart types</small></span><span><strong>6</strong><small>map types</small></span></span>
+                  <span class="cv-system-desc">Explore official datasets with interactive charts and maps, without writing code.</span>
+                </button>
+                <button class="cv-system-card" type="button" data-card="4">
+                  <span class="cv-system-name"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v17m-5 1h10M4 7h16M6 7l-3 7h6L6 7Zm12 0-3 7h6l-3-7Z"/></svg>Interactive AHP Calculator</span>
+                  <span class="cv-system-numbers"><span><strong>5</strong><small>guided steps</small></span><span><strong>4</strong><small>export formats</small></span></span>
+                  <span class="cv-system-desc">Pairwise comparisons, criterion weights and consistency checks.</span>
+                </button>
+          </div>
+          <div class="cv-system-toolbar">
+            <button type="button" class="cv-system-step" data-step="-1" aria-label="Previous application">‹</button>
+            <div class="cv-system-dots" role="group" aria-label="Select an application">
+                  <button type="button" class="cv-system-dot" data-select="0" aria-label="SIGMA-PLI" aria-pressed="true"></button>
+                  <button type="button" class="cv-system-dot" data-select="1" aria-label="SICARD" aria-pressed="false"></button>
+                  <button type="button" class="cv-system-dot" data-select="2" aria-label="HazardTrack" aria-pressed="false"></button>
+                  <button type="button" class="cv-system-dot" data-select="3" aria-label="FAD Stats" aria-pressed="false"></button>
+                  <button type="button" class="cv-system-dot" data-select="4" aria-label="Interactive AHP Calculator" aria-pressed="false"></button>
+            </div>
+            <button type="button" class="cv-system-step" data-step="1" aria-label="Next application">›</button>
+          </div>
+          <div class="cv-system-footer">
+            <button type="button" class="cv-system-pause" data-pause data-play-label="Play carousel" data-pause-label="Pause carousel" aria-label="Pause carousel">Pause</button>
+            <a href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html" rel="noopener">Open AHP calculator</a>
+          </div>
         </section>
 
         <!-- Technologies & Tools -->
