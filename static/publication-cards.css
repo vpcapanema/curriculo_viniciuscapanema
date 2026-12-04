@@ -32,3 +32,79 @@
 .publication-card-list #publicacao-terraclass-mapbiomas .publication-stacked-body > a{
   box-sizing:border-box;width:100%;height:var(--publication-height);
 }
+
+/* Extend each original artwork's edge colors into its unused frame space. */
+.publication-card-list .publication-art-frame {
+  position:relative;display:block;min-height:0;min-width:0;width:100%;
+  flex:1 1 0;container-type:size;overflow:hidden;background:var(--art-base,#fff);
+}
+.publication-card-list .publication-art-frame::before {
+  content:"";position:absolute;inset:0;
+  --art-fit-width:min(100cqw,calc(100cqh * var(--art-ratio)));
+  --art-fit-height:min(100cqh,calc(100cqw / var(--art-ratio)));
+  --art-gap-x:calc((100cqw - var(--art-fit-width))/2 + 1px);
+  --art-gap-y:calc((100cqh - var(--art-fit-height))/2 + 1px);
+  background-image:var(--art-left),var(--art-right),var(--art-top),var(--art-bottom);
+  background-repeat:no-repeat;
+  background-position:left center,right center,center top,center bottom;
+  background-size:var(--art-gap-x) var(--art-fit-height),var(--art-gap-x) var(--art-fit-height),var(--art-fit-width) var(--art-gap-y),var(--art-fit-width) var(--art-gap-y);
+}
+.publication-card-list .publication-art-frame img {
+  position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;
+}
+.publication-art-frame[data-art="0"]{
+  --art-ratio:0.752083333;--art-base:#18170c;
+  --art-left:linear-gradient(to bottom,#cad2df 0%,#b5bed0 6.25%,#8e8e98 12.5%,#c7b196 18.75%,#050905 25%,#060a08 31.25%,#0a0d08 37.5%,#0a0e06 43.75%,#18170c 50%,#473b32 56.25%,#40362c 62.5%,#3e3429 68.75%,#352c21 75%,#342a22 81.25%,#2e2620 87.5%,#272521 93.75%,#272320 100%);
+  --art-right:linear-gradient(to bottom,#eae5e9 0%,#76757a 6.25%,#8f847c 12.5%,#f1dcc7 18.75%,#5d544e 25%,#242625 31.25%,#1d201a 37.5%,#0f120c 43.75%,#14150e 50%,#312e21 56.25%,#444239 62.5%,#3f3a2f 68.75%,#39342a 75%,#423d32 81.25%,#383429 87.5%,#373228 93.75%,#322e29 100%);
+  --art-top:linear-gradient(to right,#ccd8e9 0%,#c4d1e3 6.25%,#b9c4d3 12.5%,#a1aec3 18.75%,#acb8ca 25%,#b8c1d1 31.25%,#bdc2cb 37.5%,#f1f1f4 43.75%,#cbd8e0 50%,#d5d9df 56.25%,#eaeeef 62.5%,#b8cde0 68.75%,#bdcade 75%,#b6c8d9 81.25%,#b8c8d9 87.5%,#a7a8b1 93.75%,#e9e5e8 100%);
+  --art-bottom:linear-gradient(to right,#26221f 0%,#26221d 6.25%,#312d25 12.5%,#302920 18.75%,#3c3529 25%,#373023 31.25%,#3f3328 37.5%,#392e20 43.75%,#a26f34 50%,#423723 56.25%,#a1763b 62.5%,#3b3328 68.75%,#353225 75%,#3a3227 81.25%,#342b20 87.5%,#2b261c 93.75%,#322d29 100%);
+}
+.publication-art-frame[data-art="1"]{
+  --art-ratio:1.611570248;--art-base:#f8faf9;
+  --art-left:linear-gradient(to bottom,#f6f9f6 0%,#f9fbfa 6.25%,#f7fdf9 12.5%,#fcfbfc 18.75%,#fbfdfd 25%,#fdffff 31.25%,#ffffff 37.5%,#fafcfc 43.75%,#f8faf9 50%,#f7fcfc 56.25%,#f6fbf9 62.5%,#fefefe 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-right:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#fafcfc 56.25%,#f6fbf9 62.5%,#f9fbfa 68.75%,#f9fbfa 75%,#fcfbfc 81.25%,#ffffff 87.5%,#fefefe 93.75%,#fbfdfd 100%);
+  --art-top:linear-gradient(to right,#f7f9f6 0%,#f9feff 6.25%,#f5faf8 12.5%,#f8faf9 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-bottom:linear-gradient(to right,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#fbfdfd 75%,#f7fdfa 81.25%,#f9fbfa 87.5%,#f6fbf9 93.75%,#fbfdfd 100%);
+}
+.publication-art-frame[data-art="2"]{
+  --art-ratio:0.750000000;--art-base:#f5fbfe;
+  --art-left:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#f5fbfe 50%,#dbf0fa 56.25%,#c5e9f8 62.5%,#bee5f5 68.75%,#bee5f5 75%,#bee5f5 81.25%,#bee5f5 87.5%,#bee5f5 93.75%,#ade1f6 100%);
+  --art-right:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#eef8fc 50%,#dbf0fa 56.25%,#c5e9f8 62.5%,#bee5f5 68.75%,#bee5f5 75%,#bee5f5 81.25%,#bee5f5 87.5%,#bee5f5 93.75%,#ade1f6 100%);
+  --art-top:linear-gradient(to right,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-bottom:linear-gradient(to right,#ade1f6 0%,#ade1f6 6.25%,#ade1f6 12.5%,#ade1f6 18.75%,#ade1f6 25%,#ade1f6 31.25%,#ade1f6 37.5%,#ade1f6 43.75%,#ade1f6 50%,#ade1f6 56.25%,#ade1f6 62.5%,#ade1f6 68.75%,#ade1f6 75%,#ade1f6 81.25%,#ade1f6 87.5%,#ade1f6 93.75%,#ade1f6 100%);
+}
+.publication-art-frame[data-art="3"]{
+  --art-ratio:1.000000000;--art-base:#ffffff;
+  --art-left:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#fffffd 25%,#fffffd 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#fffffd 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-right:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-top:linear-gradient(to right,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-bottom:linear-gradient(to right,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+}
+.publication-art-frame[data-art="4"]{
+  --art-ratio:1.899665552;--art-base:#62a943;
+  --art-left:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#62a943 50%,#62a943 56.25%,#62a943 62.5%,#62a943 68.75%,#62a943 75%,#62a943 81.25%,#62a943 87.5%,#62a943 93.75%,#62a943 100%);
+  --art-right:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#62a943 50%,#62a943 56.25%,#62a943 62.5%,#62a943 68.75%,#62a943 75%,#62a943 81.25%,#62a943 87.5%,#62a943 93.75%,#62a943 100%);
+  --art-top:linear-gradient(to right,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#ffffff 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-bottom:linear-gradient(to right,#62a943 0%,#62a943 6.25%,#62a943 12.5%,#62a943 18.75%,#62a943 25%,#62a943 31.25%,#62a943 37.5%,#62a943 43.75%,#62a943 50%,#62a943 56.25%,#62a943 62.5%,#62a943 68.75%,#62a943 75%,#62a943 81.25%,#62a943 87.5%,#62a943 93.75%,#62a943 100%);
+}
+.publication-art-frame[data-art="5"]{
+  --art-ratio:0.728370221;--art-base:#1b6292;
+  --art-left:linear-gradient(to bottom,#1b6292 0%,#1b6292 6.25%,#1b6292 12.5%,#1b6292 18.75%,#1b6292 25%,#1b6292 31.25%,#1b6292 37.5%,#1b6292 43.75%,#1b6292 50%,#1b6292 56.25%,#1b6292 62.5%,#1b6292 68.75%,#1b6292 75%,#1b6292 81.25%,#1b6292 87.5%,#1b6292 93.75%,#1b6292 100%);
+  --art-right:linear-gradient(to bottom,#1b6292 0%,#1b6292 6.25%,#1b6292 12.5%,#1b6292 18.75%,#1b6292 25%,#1b6292 31.25%,#1b6292 37.5%,#1b6292 43.75%,#1b6292 50%,#1b6292 56.25%,#1b6292 62.5%,#1b6292 68.75%,#1b6292 75%,#1b6292 81.25%,#1b6292 87.5%,#1b6292 93.75%,#1b6292 100%);
+  --art-top:linear-gradient(to right,#1b6292 0%,#1b6292 6.25%,#1b6292 12.5%,#1b6292 18.75%,#1b6292 25%,#1b6292 31.25%,#1b6292 37.5%,#1b6292 43.75%,#1b6292 50%,#1b6292 56.25%,#1b6292 62.5%,#1b6292 68.75%,#1b6292 75%,#1b6292 81.25%,#1b6292 87.5%,#1b6292 93.75%,#1b6292 100%);
+  --art-bottom:linear-gradient(to right,#1b6292 0%,#1b6292 6.25%,#1b6292 12.5%,#1b6292 18.75%,#1b6292 25%,#1b6292 31.25%,#1b6292 37.5%,#1b6292 43.75%,#1b6292 50%,#1b6292 56.25%,#1b6292 62.5%,#1b6292 68.75%,#1b6292 75%,#1b6292 81.25%,#1b6292 87.5%,#1b6292 93.75%,#1b6292 100%);
+}
+.publication-art-frame[data-art="6"]{
+  --art-ratio:1.000000000;--art-base:#fafafa;
+  --art-left:linear-gradient(to bottom,#e6e7e9 0%,#ebebed 6.25%,#eeeef0 12.5%,#f2f2f2 18.75%,#f5f5f7 25%,#f7f7f7 31.25%,#f8f8f8 37.5%,#f9f9f9 43.75%,#fafafa 50%,#f9f9f9 56.25%,#f8f8f8 62.5%,#f7f7f7 68.75%,#f5f5f7 75%,#f2f2f2 81.25%,#eeeef0 87.5%,#ebebed 93.75%,#e6e7e9 100%);
+  --art-right:linear-gradient(to bottom,#e6e7e9 0%,#ebebed 6.25%,#eeeef0 12.5%,#f2f2f2 18.75%,#f5f5f7 25%,#f7f7f7 31.25%,#f8f8f8 37.5%,#f9f9f9 43.75%,#fafafa 50%,#f9f9f9 56.25%,#f8f8f8 62.5%,#f7f7f7 68.75%,#f5f5f7 75%,#f2f2f2 81.25%,#eeeef0 87.5%,#ebebed 93.75%,#e6e7e9 100%);
+  --art-top:linear-gradient(to right,#e6e7e9 0%,#ebebed 6.25%,#eeeef0 12.5%,#f2f2f2 18.75%,#f5f5f7 25%,#f7f7f7 31.25%,#f8f8f8 37.5%,#f9f9f9 43.75%,#fafafa 50%,#f9f9f9 56.25%,#f8f8f8 62.5%,#f7f7f7 68.75%,#f5f5f7 75%,#f2f2f2 81.25%,#eeeef0 87.5%,#ebebed 93.75%,#e6e7e9 100%);
+  --art-bottom:linear-gradient(to right,#e6e7e9 0%,#ebebed 6.25%,#eeeef0 12.5%,#f2f2f2 18.75%,#f5f5f7 25%,#f7f7f7 31.25%,#f8f8f8 37.5%,#f9f9f9 43.75%,#fafafa 50%,#f9f9f9 56.25%,#f8f8f8 62.5%,#f7f7f7 68.75%,#f5f5f7 75%,#f2f2f2 81.25%,#eeeef0 87.5%,#ebebed 93.75%,#e6e7e9 100%);
+}
+.publication-art-frame[data-art="7"]{
+  --art-ratio:1.116638079;--art-base:#c1c77d;
+  --art-left:linear-gradient(to bottom,#a2b163 0%,#c3c97d 6.25%,#5c9422 12.5%,#5c9422 18.75%,#5b9422 25%,#629a2a 31.25%,#95a94f 37.5%,#c2c87c 43.75%,#c1c77d 50%,#c1c77d 56.25%,#91ab4e 62.5%,#8ca649 68.75%,#5b9121 75%,#5b9221 81.25%,#5c9523 87.5%,#a7b55f 93.75%,#829f42 100%);
+  --art-right:linear-gradient(to bottom,#ffffff 0%,#ffffff 6.25%,#ffffff 12.5%,#ffffff 18.75%,#ffffff 25%,#edeef0 31.25%,#edeef0 37.5%,#edeef0 43.75%,#68a6cb 50%,#68a6cb 56.25%,#68a6cb 62.5%,#f7f7f9 68.75%,#f7f7f9 75%,#f7f7f9 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-top:linear-gradient(to right,#b4bd6d 0%,#c4c87e 6.25%,#c2c77c 12.5%,#a8b764 18.75%,#b3bb6d 25%,#babe78 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+  --art-bottom:linear-gradient(to right,#9bae58 0%,#799b3d 6.25%,#82a051 12.5%,#bbc176 18.75%,#b9c074 25%,#c1c67d 31.25%,#ffffff 37.5%,#ffffff 43.75%,#ffffff 50%,#ffffff 56.25%,#ffffff 62.5%,#ffffff 68.75%,#ffffff 75%,#ffffff 81.25%,#ffffff 87.5%,#ffffff 93.75%,#ffffff 100%);
+}
