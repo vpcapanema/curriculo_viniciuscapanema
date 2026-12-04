@@ -41,3 +41,33 @@
 }
 
 .cv-system-pause[hidden]{display:none!important}
+
+/* Portrait project cards and centered side controls. */
+.cv-system-stage{position:relative;width:100%}
+.cv-system-section[data-enhanced] .cv-system-stage{max-width:26rem;margin-inline:auto}
+.cv-system-section[data-enhanced] .cv-system-card{
+  width:69%;height:clamp(21rem,110cqi,27rem);
+}
+.cv-system-intro{display:flex;flex:1 1 auto;flex-direction:column;min-width:0;padding:1.18rem .92rem}
+.cv-system-name{display:flex;align-items:flex-start;min-height:0;padding:0;gap:.55rem;font-size:clamp(1rem,6cqi,1.33rem);line-height:1.17}
+.cv-system-name svg{margin-top:.06rem}
+.cv-system-intro .cv-system-desc{display:block;padding:0;margin-top:.68rem;font-size:clamp(.82rem,4.4cqi,.99rem);line-height:1.52;overflow-wrap:anywhere}
+.cv-system-numbers{flex:0 0 auto;margin-top:auto;min-height:7.6rem;padding:.95rem .83rem;gap:.55rem}
+.cv-system-numbers strong{font-size:clamp(.97rem,6.4cqi,1.52rem)}
+.cv-system-card-foot{display:flex;align-items:center;justify-content:space-between;flex:0 0 auto;gap:.35rem;padding:.7rem .85rem;color:var(--muted);border-top:1px solid var(--line);font-size:.65rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.cv-system-step{display:none}
+.cv-system-section[data-enhanced] .cv-system-stage > .cv-system-step{
+  position:absolute;top:50%;z-index:9;transform:translateY(-50%);
+  display:grid;place-items:center;line-height:1;padding:0;
+  inline-size:clamp(30px,12cqi,41px);block-size:clamp(30px,12cqi,41px);
+  border:1px solid var(--line);color:var(--fg);background:var(--surface);
+  box-shadow:0 5px 16px rgb(3 16 43 / 18%);border-radius:50%;
+}
+.cv-system-stage > .cv-system-step[data-step="-1"]{left:0}
+.cv-system-stage > .cv-system-step[data-step="1"]{right:0}
+.cv-system-section[data-enhanced] .cv-system-stage > .cv-system-step:hover{border-color:var(--accent);background:var(--surface-2)}
+.cv-system-section[data-enhanced] .cv-system-toolbar{margin-top:.58rem}
+@media print{
+  .cv-system-section[data-enhanced] .cv-system-card{height:auto;width:100%}
+  .cv-system-section[data-enhanced] .cv-system-stage > .cv-system-step{display:none}
+}
