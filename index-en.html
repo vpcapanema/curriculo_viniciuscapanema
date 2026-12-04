@@ -17,18 +17,18 @@
 /* ===== V08 Web Layout — editorial atlas ===== */
 :root{
   --bg:#071B45;
-  --bg-soft:#102C4C;
-  --fg:#EAF3F8;
-  --muted:#A9C1CC;
-  --surface:#10274A;
-  --surface-2:#132F45;
-  --line:#2C4F67;
-  --accent:#58D4EE;
-  --accent-dark:#12477A;
-  --button-accent:#17638A;
-  --accent-2:#B9D868;
-  --accent-light:#477387;
-  --ring:rgba(37,165,202,.25);
+  --bg-soft:#142E2B;
+  --fg:#EDF5E7;
+  --muted:#B4C8B2;
+  --surface:#112922;
+  --surface-2:#183528;
+  --line:#3D5C40;
+  --accent:#8DD500;
+  --accent-dark:#67B900;
+  --button-accent:#8DD500;
+  --accent-2:#A9D86D;
+  --accent-light:#57824D;
+  --ring:rgba(103,185,0,.25);
   --radius:12px;
   --radius-lg:20px;
   --shadow:0 8px 20px rgba(0,0,0,.28);
@@ -37,36 +37,36 @@
 
 :root.dark{
   --bg:#071B45;
-  --bg-soft:#102C4C;
-  --fg:#EAF3F8;
-  --muted:#A9C1CC;
-  --surface:#10274A;
-  --surface-2:#132F45;
-  --line:#2C4F67;
-  --accent:#58D4EE;
-  --accent-dark:#12477A;
-  --button-accent:#17638A;
-  --accent-2:#B9D868;
-  --accent-light:#477387;
-  --ring:rgba(37,165,202,.25);
+  --bg-soft:#142E2B;
+  --fg:#EDF5E7;
+  --muted:#B4C8B2;
+  --surface:#112922;
+  --surface-2:#183528;
+  --line:#3D5C40;
+  --accent:#8DD500;
+  --accent-dark:#67B900;
+  --button-accent:#8DD500;
+  --accent-2:#A9D86D;
+  --accent-light:#57824D;
+  --ring:rgba(103,185,0,.25);
 }
 
 :root.light{
-  --bg:#F2F7FA;
-  --bg-soft:#E7F0ED;
-  --fg:#102B43;
-  --muted:#435E69;
-  --surface:#FCFEFF;
-  --surface-2:#EBF4EF;
-  --line:#C8D9D9;
-  --accent:#125B86;
-  --accent-dark:#071B45;
-  --button-accent:#125B86;
-  --accent-2:#225B43;
-  --accent-light:#B5D8E2;
-  --ring:rgba(18,91,134,.2);
-  --shadow:0 6px 18px rgba(7,27,69,.12);
-  --shadow-lg:0 18px 40px rgba(7,27,69,.18);
+  --bg:#F5F9EF;
+  --bg-soft:#E7F1DF;
+  --fg:#162B22;
+  --muted:#435D4B;
+  --surface:#FDFFF9;
+  --surface-2:#EAF4E2;
+  --line:#C5D8BB;
+  --accent:#286816;
+  --accent-dark:#67B900;
+  --button-accent:#8DD500;
+  --accent-2:#266336;
+  --accent-light:#AFCBA0;
+  --ring:rgba(40,104,22,.2);
+  --shadow:0 6px 18px rgba(22,43,34,.12);
+  --shadow-lg:0 18px 40px rgba(22,43,34,.18);
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -76,8 +76,8 @@ body{
   font:16px/1.72 "Inter",system-ui,sans-serif;
   color:var(--fg);
   background:
-    radial-gradient(circle at 8% 15%, rgba(37,165,202,.14), transparent 26%),
-    radial-gradient(circle at 88% 6%, rgba(99,156,96,.16), transparent 30%),
+    radial-gradient(circle at 8% 15%, rgba(103,185,0,.14), transparent 26%),
+    radial-gradient(circle at 88% 6%, rgba(103,185,0,.16), transparent 30%),
     linear-gradient(165deg, var(--bg) 0%, var(--bg-soft) 100%);
   min-height:100vh;
 }
@@ -206,10 +206,10 @@ a:hover{color:var(--accent);opacity:.92}
 .btn-primary{
   border-color:transparent;
   background:linear-gradient(120deg, var(--accent-dark), var(--button-accent));
-  color:#fff;
+  color:#162B22;
 }
 
-.btn-primary:hover{background:linear-gradient(120deg, #173A31, var(--accent-dark))}
+.btn-primary:hover{background:linear-gradient(120deg, #A7E347, var(--accent-dark));color:#162B22}
 
 .hero{
   max-width:1364px;
@@ -246,7 +246,7 @@ a:hover{color:var(--accent);opacity:.92}
   right:-50px;
   top:-52px;
   border-radius:50%;
-  background:radial-gradient(circle at center, rgba(37,165,202,.5), transparent 68%);
+  background:radial-gradient(circle at center, rgba(103,185,0,.5), transparent 68%);
 }
 
 .hero-text h1{font-size:clamp(1.8rem,4.8vw,3.2rem);margin-bottom:14px;font-weight:900}
@@ -283,7 +283,7 @@ a:hover{color:var(--accent);opacity:.92}
   margin:16px 0 24px;
   font-size:13px;
   opacity:.9;
-  background:linear-gradient(165deg, var(--surface-2), rgba(99,156,96,.08));
+  background:linear-gradient(165deg, var(--surface-2), rgba(103,185,0,.08));
   padding:12px 16px;
   border-radius:12px;
   border:1px solid var(--line);
@@ -320,7 +320,7 @@ a:hover{color:var(--accent);opacity:.92}
   display:grid;
   place-items:center;
   background:
-    linear-gradient(140deg, rgba(99,156,96,.26), transparent 45%),
+    linear-gradient(140deg, rgba(103,185,0,.26), transparent 45%),
     linear-gradient(170deg, var(--surface), var(--surface-2));
 }
 
@@ -598,6 +598,7 @@ a:hover{color:var(--accent);opacity:.92}
   .section{padding:0 12px}
   .hero{padding:0 12px}
 }
+:where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>
