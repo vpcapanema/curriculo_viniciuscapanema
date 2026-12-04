@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400..800&amp;family=Inter:wght@400..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400..800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./static/bootstrap-icons.min.css">
 <style>
 /* Fallback fonts */
@@ -17,17 +17,17 @@
 /* ===== V08 Web Layout — editorial atlas ===== */
 :root{
   --bg:#071B45;
-  --bg-soft:#142E2B;
-  --fg:#EDF5E7;
-  --muted:#B4C8B2;
-  --surface:#112922;
-  --surface-2:#183528;
-  --line:#3D5C40;
+  --bg-soft:#183322;
+  --fg:#f8fcf0;
+  --muted:#b5c1ce;
+  --surface:#162f23;
+  --surface-2:#1f4334;
+  --line:#376a23;
   --accent:#8DD500;
   --accent-dark:#67B900;
   --button-accent:#8DD500;
-  --accent-2:#A9D86D;
-  --accent-light:#57824D;
+  --accent-2:#a6de38;
+  --accent-light:#3f771d;
   --ring:rgba(103,185,0,.25);
   --radius:12px;
   --radius-lg:20px;
@@ -37,43 +37,43 @@
 
 :root.dark{
   --bg:#071B45;
-  --bg-soft:#142E2B;
-  --fg:#EDF5E7;
-  --muted:#B4C8B2;
-  --surface:#112922;
-  --surface-2:#183528;
-  --line:#3D5C40;
+  --bg-soft:#183322;
+  --fg:#f8fcf0;
+  --muted:#b5c1ce;
+  --surface:#162f23;
+  --surface-2:#1f4334;
+  --line:#376a23;
   --accent:#8DD500;
   --accent-dark:#67B900;
   --button-accent:#8DD500;
-  --accent-2:#A9D86D;
-  --accent-light:#57824D;
+  --accent-2:#a6de38;
+  --accent-light:#3f771d;
   --ring:rgba(103,185,0,.25);
 }
 
 :root.light{
-  --bg:#F5F9EF;
-  --bg-soft:#E7F1DF;
-  --fg:#162B22;
-  --muted:#435D4B;
-  --surface:#FDFFF9;
-  --surface-2:#EAF4E2;
-  --line:#C5D8BB;
-  --accent:#286816;
+  --bg:#eff6f0;
+  --bg-soft:#e4f1df;
+  --fg:#162238;
+  --muted:#59677a;
+  --surface:#fcfef9;
+  --surface-2:#ebf5e4;
+  --line:#c9dec6;
+  --accent:#336116;
   --accent-dark:#67B900;
   --button-accent:#8DD500;
-  --accent-2:#266336;
-  --accent-light:#AFCBA0;
-  --ring:rgba(40,104,22,.2);
-  --shadow:0 6px 18px rgba(22,43,34,.12);
-  --shadow-lg:0 18px 40px rgba(22,43,34,.18);
+  --accent-2:#2b541a;
+  --accent-light:#bedaaf;
+  --ring:rgba(103,185,0,.2);
+  --shadow:0 6px 18px rgba(7,27,69,.12);
+  --shadow-lg:0 18px 40px rgba(7,27,69,.18);
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 
 body{
-  font:16px/1.72 "Inter",system-ui,sans-serif;
+  font:16px/1.72 Arial,Helvetica,sans-serif;
   color:var(--fg);
   background:
     radial-gradient(circle at 8% 15%, rgba(103,185,0,.14), transparent 26%),
@@ -206,10 +206,10 @@ a:hover{color:var(--accent);opacity:.92}
 .btn-primary{
   border-color:transparent;
   background:linear-gradient(120deg, var(--accent-dark), var(--button-accent));
-  color:#162B22;
+  color:#162238;
 }
 
-.btn-primary:hover{background:linear-gradient(120deg, #A7E347, var(--accent-dark));color:#162B22}
+.btn-primary:hover{background:linear-gradient(120deg, #a7df3b, var(--accent-dark));color:#162238}
 
 .hero{
   max-width:1364px;
