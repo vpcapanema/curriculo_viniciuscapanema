@@ -1080,78 +1080,12 @@ a:hover{color:var(--accent);opacity:.92}
         <!-- Tecnologias & Ferramentas -->
         <div class="card tech-card">
           <h2 class="mb-16">Tecnologias & Ferramentas</h2>
-          <ul class="timeline">
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">Geoprocessamento & Sensoriamento Remoto</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Desktop GIS:</strong> QGIS (modelador gráfico, plugins Python, análise espacial avançada), ArcGIS/ArcGIS Pro (geoprocessamento, análise de redes, 3D), TerraView, TerraAmazon (monitoramento florestal), GEODA (análise exploratória espacial), AutoCAD (projetos CAD-GIS), TopoEVN (topografia e georreferenciamento).</p>
-                <p class="text-muted"><strong>Cloud & Big Data GEO:</strong> Google Earth Engine (processamento massivo de imagens de satélite, séries temporais, classificação supervisionada/não-supervisionada, índices espectrais NDVI/EVI/NDWI).</p>
-                <p class="text-muted"><strong>Bibliotecas & CLI:</strong> GDAL/OGR (conversão e processamento raster/vector via linha de comando e Python), PROJ (transformações de coordenadas), Rasterio, Fiona, Shapely, GeoPandas.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">Programação & Análise de Dados</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Python:</strong> Pandas/GeoPandas (manipulação de dados tabulares e espaciais), NumPy/SciPy (computação científica), Matplotlib/Seaborn (visualização), Scikit-learn (aprendizado de máquina aplicado à classificação de imagens), Rasterio/GDAL (processamento raster), Shapely/Fiona (geometrias vetoriais), PyProj (projeções), Requests/BeautifulSoup (extração de dados da web) e SQLAlchemy (ORM para bancos de dados).</p>
-                <p class="text-muted"><strong>R:</strong> Análise estatística espacial, processamento de imagens de satélite (raster, terra, rgdal), visualização (ggplot2), modelagem preditiva, análise de séries temporais.</p>
-                <p class="text-muted"><strong>JavaScript:</strong> Conhecimento intermediário para desenvolvimento web, manipulação de DOM, integração com APIs REST, bibliotecas de visualização (Chart.js, Leaflet.js).</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">Banco de Dados Espaciais</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>PostgreSQL/PostGIS:</strong> Modelagem de dados espaciais, funções ST_* (ST_Intersects, ST_Buffer, ST_Union, ST_Distance, ST_Within), índices espaciais (GIST, SP-GIST, BRIN), análise topológica, geocodificação reversa, otimização de queries espaciais, triggers e stored procedures.</p>
-                <p class="text-muted"><strong>Boas Práticas:</strong> Normalização de esquemas, restrições e validações geométricas, visualizações materializadas para consultas complexas, particionamento de tabelas grandes, backup e restauração, replicação e alta disponibilidade.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">WebGIS & Publicação de Serviços</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Frontend:</strong> Leaflet.js (mapas interativos, controle de camadas, filtros dinâmicos, popups personalizados, plugins de clustering, heatmaps, draw tools), OpenLayers (alternativa para projetos complexos).</p>
-                <p class="text-muted"><strong>Servidores de Mapas:</strong> GeoServer (publicação WMS/WFS/WMTS, SLD styling, cache com GeoWebCache, integração com PostGIS), QGIS Server (serviços OGC leves), MapServer.</p>
-                <p class="text-muted"><strong>Tiles & Performance:</strong> Geração de tiles vetoriais (MVT), cache de tiles raster, otimização de estilos, compressão de dados, CDN para entrega global.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">APIs & Backend Geoespacial</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>FastAPI:</strong> Desenvolvimento de APIs REST geoespaciais (endpoints para consultas espaciais, filtros por geometria, buffers dinâmicos), autenticação JWT, rate limiting, logging estruturado, validação Pydantic, documentação automática (Swagger/OpenAPI).</p>
-                <p class="text-muted"><strong>Otimização:</strong> SQL queries otimizadas com EXPLAIN ANALYZE, views materializadas, cache Redis, paginação de resultados, compressão de respostas GeoJSON, CORS configurado.</p>
-                <p class="text-muted"><strong>Integração:</strong> Consumo de APIs externas (IBGE, INPE, OpenStreetMap, serviços meteorológicos), webhooks, processamento assíncrono com Celery/RQ.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">DevOps & Infraestrutura</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Containers:</strong> Docker (criação de imagens, Dockerfile otimizado, multi-stage builds), Docker Compose (orquestração local de stacks completos: PostGIS + GeoServer + API + Frontend).</p>
-                <p class="text-muted"><strong>Web Servers:</strong> Nginx (reverse proxy, load balancing, compressão gzip/brotli, cache HTTP, configuração SSL/TLS), Apache (alternativa para projetos legados).</p>
-                <p class="text-muted"><strong>Deploy & CI/CD:</strong> Git/GitHub (versionamento, workflows), conhecimento em GitHub Actions, deploy em servidores Linux (Ubuntu/Debian), monitoramento básico com logs.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">IA &amp; Machine Learning Aplicados</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Ferramentas de IA:</strong> Domínio de ferramentas modernas de inteligência artificial (ChatGPT, Claude, GitHub Copilot) aplicadas à geração de código, análise de dados, automação de processos, documentação técnica e resolução de problemas complexos.</p>
-                <p class="text-muted"><strong>ML Geoespacial:</strong> Classificação supervisionada de imagens de satélite (Random Forest, SVM), detecção de mudanças, segmentação de objetos, análise preditiva espacial, validação de modelos (matriz de confusão, acurácia, Kappa).</p>
-                <p class="text-muted"><strong>Processamento de Linguagem Natural:</strong> Prompt engineering para otimização de tarefas, integração de LLMs em workflows de desenvolvimento.</p>
-              </div>
-            </li>
-            <li class="card-item">
-              <h3 onclick="toggleTimeline(this)">Governança & Qualidade de Dados</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Metadados & Catalogação:</strong> Documentação de conjuntos de dados conforme os padrões ISO 19115/19139, uso do GeoNetwork para catalogação e registro da linhagem dos dados (proveniência).</p>
-                <p class="text-muted"><strong>Versionamento:</strong> Git para código e scripts, controle de versões de shapefiles/GeoJSON, histórico de alterações em bancos de dados (triggers de auditoria).</p>
-                <p class="text-muted"><strong>Qualidade:</strong> Validação topológica de geometrias, detecção de overlaps/gaps, análise de completude, acurácia posicional, documentação reprodutível com Jupyter Notebooks/R Markdown.</p>
-              </div>
-            </li>
-            <li class="card-item padding-0">
-              <h3 onclick="toggleTimeline(this)">Office & Produtividade</h3>
-              <div class="timeline-content">
-                <p class="text-muted"><strong>Microsoft Office:</strong> Word (elaboração de relatórios técnicos de alta complexidade, formatação segundo as normas da ABNT e revisões colaborativas), PowerPoint (apresentações executivas com infográficos, mapas e dashboards), Excel (análise de dados com tabelas dinâmicas, fórmulas avançadas, macros VBA e integração com Power Query) e Outlook (gestão de e-mails, calendários e tarefas).</p>
-                <p class="text-muted"><strong>Outras Ferramentas:</strong> Google Workspace (Docs, Sheets, Slides para colaboração em tempo real), Markdown (documentação técnica), LaTeX (documentos científicos), Notion/Obsidian (gestão de conhecimento).</p>
-              </div>
-            </li>
-          </ul>
+          <p class="text-muted mb-16"><strong>Banco de dados:</strong> PostgreSQL, PostGIS e SQL para modelagem e consultas espaciais.</p>
+          <p class="text-muted mb-16"><strong>Backend e APIs:</strong> Python e FastAPI para serviços REST e consultas geoespaciais.</p>
+          <p class="text-muted mb-16"><strong>Processamento e análise de dados:</strong> Pandas, GeoPandas, GDAL/OGR e Rasterio para pipelines de dados vetoriais, raster e tabulares.</p>
+          <p class="text-muted mb-16"><strong>WebGIS e visualização:</strong> GeoServer (WMS/WFS), Leaflet, MapLibre GL JS e Plotly para publicar camadas, mapas e painéis interativos.</p>
+          <p class="text-muted mb-16"><strong>Infraestrutura e deploy:</strong> Apache HTTP Server, Nginx, Docker, Docker Compose e Linux para hospedar e operar as aplicações.</p>
+          <p class="text-muted mb-16"><strong>Desenvolvimento web e versionamento:</strong> JavaScript, Git e GitHub.</p>
         </div>
       </aside>
 
