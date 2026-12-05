@@ -602,6 +602,7 @@ a:hover{color:var(--accent);opacity:.92}
 </style>
 <link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 <link rel="stylesheet" href="./static/publication-cards.css?v=4">
+<link rel="stylesheet" href="./static/cv-publications-more.css?v=1">
 <link rel="stylesheet" href="./static/cv-system-deck.css?v=4">
 <script src="./static/cv-system-deck.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-vpc-menu.css?v=1">
@@ -1124,7 +1125,7 @@ a:hover{color:var(--accent);opacity:.92}
         </div>
 
         <!-- Publications -->
-        <div class="card mb-24">
+        <div class="card mb-24 cv-publications" id="publicacoes">
           <h2 class="mb-16">Publications</h2>
           <ul class="timeline publication-card-list">
             <li class="card-item publication-card-item publication-stacked">
@@ -1165,7 +1166,11 @@ a:hover{color:var(--accent);opacity:.92}
                 </div>
               </div>
             </li>
-            <li class="card-item publication-card-item publication-stacked">
+          </ul>
+          <details class="cv-publications-more">
+            <summary class="btn"><span class="cv-pubs-more">Show 8 more publications</span><span class="cv-pubs-less">Show fewer publications</span></summary>
+            <ul class="timeline publication-card-list">
+              <li class="card-item publication-card-item publication-stacked">
               <h3><a href="https://www.alice.cnptia.embrapa.br/alice/handle/doc/1146292" rel="noopener" lang="pt-BR">Unidades de conservação da Amazônia brasileira prioritárias para restauração florestal ativa: resultados preliminares</a></h3>
               <div class="publication-stacked-body">
                 <a class="publication-art" href="https://iz.agricultura.sp.gov.br/evento.php?id=385" rel="noopener"><span class="publication-art-frame" data-art="3"><img src="./static/img/publications/ciic-16-2022.webp" alt="Cartaz de divulgação do 16º CIIC" loading="lazy" decoding="async"></span><span class="publication-art-caption">CIIC · 2022</span></a>
@@ -1258,6 +1263,7 @@ a:hover{color:var(--accent);opacity:.92}
               </div>
             </li>
           </ul>
+          </details>
         </div>
       </main>
     </div>

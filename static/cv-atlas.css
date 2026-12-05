@@ -101,3 +101,7 @@
 .cv-footer-watermark{position:absolute;left:-70px;bottom:-90px;width:340px;height:340px;max-width:none;opacity:.045;pointer-events:none}
 @media(max-width:1020px){.cv-footer-top{grid-template-columns:1fr 1fr;gap:2.2rem}.cv-footer-identity{grid-column:1/-1}}
 @media(max-width:720px){.cv-footer-top{grid-template-columns:1fr;gap:1.8rem;padding-block:2.2rem 1.6rem}.cv-footer-legal{flex-direction:column}.cv-vpc-footer .cv-footer-shell{width:calc(100% - 2rem)}}
+
+/* Wordmarks used in the source navbars when no pictogram is supplied. */
+.cv-atlas-gallery .cv-system-name .cv-app-wordmark{flex:none;white-space:nowrap;padding:.22em .38em;color:#fff;background:#142c32;border-radius:.24rem;font-size:.73em;font-weight:800;letter-spacing:.035em}
+#projeto-estadualizacao .cv-system-name .cv-app-wordmark{background:#071b45}

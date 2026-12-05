@@ -1,0 +1,21 @@
+/* Publications stay compact until the reader asks to see the remaining entries. */
+.cv-publications-more { margin-top:.85rem; }
+.cv-publications-more summary { width:fit-content; max-width:100%; gap:.45em; min-height:36px; font-size:.86rem; list-style:none; }
+.cv-publications-more summary::-webkit-details-marker { display:none; }
+.cv-publications-more summary::before { content:"+"; font-weight:800; }
+.cv-publications-more[open] summary::before { content:"−"; }
+.cv-publications-more:not([open]) .cv-pubs-less,.cv-publications-more[open] .cv-pubs-more{display:none}
+.cv-publications-more .publication-card-list { margin-top:1rem; }
+@media (min-width:981px) and (max-width:1023px) {
+ .vpc-territory .split > main.content { min-width:0; }
+}
+@media screen and (min-width:981px) {
+ .vpc-territory .split:has(.cv-publications) { align-items:stretch; }
+ .vpc-territory .split > main.content:has(.cv-publications) { display:flex;flex-direction:column; }
+ .cv-publications { flex:1 0 auto;display:flex;flex-direction:column; }
+ .cv-publications-more { margin-top:auto;padding-top:.85rem; }
+}
+@media print {
+ .cv-publications-more summary { display:none!important; }
+ .cv-publications-more::details-content { content-visibility:visible!important; display:block!important; }
+}
