@@ -9,6 +9,9 @@
 .nav.cv-vpc-header {
   --vpc-header-lime: #8dd500;
   --vpc-header-text: #cfdaea;
+  --vpc-controls-size: 38px;
+  --vpc-controls-inline-offset: 8px;
+  --vpc-controls-block-offset: 7px;
 }
 .nav.cv-vpc-header .logo,
 .nav.cv-vpc-header .nav-actions > .btn,
@@ -27,8 +30,16 @@
 .nav.cv-vpc-header .nav-actions :is(.cv-language-option, .cv-theme-control) {
   display: inline-grid;
   place-items: center;
-  min-width: 44px;
-  min-height: 44px;
+  /* Keep the original 44px layout slot so the menu and CV link do not move. */
+  flex: 0 0 auto;
+  width: var(--vpc-controls-size);
+  height: var(--vpc-controls-size);
+  min-width: var(--vpc-controls-size);
+  min-height: var(--vpc-controls-size);
+  margin: 3px;
+  position: relative;
+  inset-inline-start: var(--vpc-controls-inline-offset);
+  inset-block-start: var(--vpc-controls-block-offset);
   padding: 0;
   background: transparent;
   color: var(--vpc-header-text);
@@ -50,10 +61,16 @@
 .cv-language-option img {
   display: block;
   border-radius: 2px;
-  width: 26px;
+  width: 23px;
   height: auto;
 }
-.cv-theme-control svg { pointer-events: none; }
+.cv-theme-control svg { width: 17px; height: 17px; pointer-events: none; }
+@media (max-width: 480px) {
+  .nav.cv-vpc-header {
+    --vpc-controls-inline-offset: 5px;
+    --vpc-controls-block-offset: 5px;
+  }
+}
 .cv-theme-control .cv-theme-sun { display: none; }
 :root:not(.light) .cv-theme-control .cv-theme-moon { display: none; }
 :root:not(.light) .cv-theme-control .cv-theme-sun { display: block; }
