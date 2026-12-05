@@ -2,8 +2,7 @@
 :root { --atlas-section-green:var(--vpc-lime); }
 :root.light {
   color-scheme:light;
-  /* Darker shade of the VPC green hue for legible text on white. */
-  --atlas-section-green:#3b6900;
+  --atlas-section-green:var(--vpc-green);
   --vpc-opening:var(--vpc-band-light);
   --vpc-territory:var(--vpc-band-light);
   --vpc-institutional:var(--vpc-band-light);
@@ -46,7 +45,7 @@
 .cv-atlas-gallery .cv-system-stage{max-width:43rem}
 .cv-atlas-gallery .cv-system-card{border-radius:1rem}
 .cv-atlas-gallery .cv-system-name{margin:0;color:#071b45;background:#fff;text-align:left;justify-content:flex-start;padding-inline:clamp(.65rem,2.25cqi,1.25rem);font-size:clamp(.85rem,2.8cqi,1.1rem)}
-.cv-atlas-gallery .cv-system-name i{display:grid;place-items:center;width:clamp(26px,7cqi,40px);height:clamp(26px,7cqi,40px);color:#356d12;border-radius:.4rem;background:#eff7e8;font-size:clamp(.9rem,3.5cqi,1.24rem);flex:none}
+.cv-atlas-gallery .cv-system-name i{display:grid;place-items:center;width:clamp(26px,7cqi,40px);height:clamp(26px,7cqi,40px);color:var(--vpc-green);border-radius:.4rem;background:#eff7e8;font-size:clamp(.9rem,3.5cqi,1.24rem);flex:none}
 .cv-atlas-gallery .cv-system-intro{justify-content:flex-start}
 .cv-atlas-gallery .cv-system-intro p{margin:0}
 .cv-atlas-gallery .cv-atlas-art{display:grid;align-content:center;justify-items:center;gap:.5rem;padding:.68rem;background:radial-gradient(ellipse at 50% -20%,#175d69 0%,#0c3447 44%,#071b45 100%);color:#fff;text-align:center}
