@@ -73,3 +73,8 @@
   .cv-system-section[data-enhanced] .cv-system-card{grid-area:auto;left:0;width:100%;height:auto;min-height:0;transform:none;opacity:1;box-shadow:none;break-inside:avoid}
   .cv-system-section[data-enhanced] .cv-system-toolbar,.cv-system-footer,.cv-system-section[data-enhanced] .cv-system-stage>.cv-system-step{display:none}
 }
+
+/* Keep three- and four-metric cards legible in the two-column mobile grid. */
+.cv-system-numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cv-system-numbers>span:last-child:nth-child(odd){grid-column:1/-1}
+.cv-system-numbers strong{font-size:clamp(.85rem,5.35cqi,1.45rem);overflow-wrap:normal}
