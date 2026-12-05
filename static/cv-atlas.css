@@ -1,29 +1,45 @@
-/* Color roles shared by the portfolio and CV. Keep the institutional masthead and footer navy. */
-:root { --atlas-section-green:#8dd500; }
+/* Corporate VPC light sections: white canvas, neutral ink and paper, green accents. */
+:root { --atlas-section-green:var(--vpc-lime); }
 :root.light {
   color-scheme:light;
-  --atlas-section-green:#356d12;
-  --vpc-opening:radial-gradient(ellipse at 81% 35%,#d5e9e5 0,#eef7f4 46%,#f9fcfb 100%);
-  --vpc-territory:radial-gradient(ellipse at 88% 42%,#d4eae4 0,#edf7f2 51%,#f6faf9 100%);
-  --vpc-institutional:linear-gradient(145deg,#eff6fd,#e8f0f8);
-  --vpc-band-light:#fff;
+  /* Darker shade of the VPC green hue for legible text on white. */
+  --atlas-section-green:#3b6900;
+  --vpc-opening:var(--vpc-band-light);
+  --vpc-territory:var(--vpc-band-light);
+  --vpc-institutional:var(--vpc-band-light);
+  --bg:var(--vpc-band-light);
+  --bg-soft:var(--vpc-paper-light);
+  --fg:var(--vpc-text-light);
+  --muted:var(--vpc-muted-light);
+  --surface:var(--vpc-card-light);
+  --surface-2:var(--vpc-paper-light);
+  --line:var(--vpc-line-light);
+  --accent:var(--vpc-navy);
+  --accent-2:var(--vpc-navy);
+  --accent-light:var(--vpc-line-light);
 }
 :root:not(.light) { color-scheme:dark; }
-:root.light .vpc-band.vpc-dark {
-  --fg:#162238;--muted:#435870;--surface:#fff;--surface-2:#edf5f5;
-  --line:#c7d9df;--accent:#356d12;--accent-2:#28540c;--accent-light:#ccdfda;
-  --vpc-title:#071b45;
+:root.light .vpc-band {
+  --fg:var(--vpc-text-light);--muted:var(--vpc-muted-light);
+  --surface:var(--vpc-card-light);--surface-2:var(--vpc-paper-light);
+  --line:var(--vpc-line-light);--accent:var(--vpc-navy);--accent-2:var(--vpc-navy);
+  --accent-light:var(--vpc-line-light);--vpc-title:var(--vpc-text-light);
 }
-:root.light .vpc-band.vpc-dark :is(.card,.panel,.hero-stats){
-  background:#fff; border-color:#c7d9df; box-shadow:0 12px 24px rgb(7 27 69 / 7%);
+:root.light .vpc-band.vpc-contact { --vpc-title:var(--vpc-navy);--fg:var(--vpc-navy); }
+:root.light .vpc-band :is(.card,.panel,.hero-stats) {
+  background:var(--vpc-card-light);border-color:var(--vpc-line-light);
+  box-shadow:0 12px 24px rgb(7 27 69 / 7%);
 }
-:root.light .vpc-opening::before{opacity:.18;background-image:linear-gradient(rgb(31 112 88/22%) 1px,transparent 1px),linear-gradient(90deg,rgb(31 112 88/22%) 1px,transparent 1px)}
-:root.light .vpc-band :is(.hero-text h1 span,.hero-stat strong,.leadership-role){color:#356d12}
-:root.light .vpc-band .hero-stat-title{color:#435870}
-:root.light .vpc-band.vpc-dark .btn:not(.btn-primary){background:#fff;color:#071b45;border-color:#9bb8bc}
-:root.light .vpc-band.vpc-dark .btn:not(.btn-primary):hover{background:#e9f4eb;border-color:#356d12}
-:root.light .vpc-band.vpc-dark :where(a,button):focus-visible{outline-color:#356d12}
-:root.light .vpc-band .hero-avatar img{border-color:#9bb8bc}
+:root.light .vpc-band .card:hover{border-color:var(--vpc-green)}
+:root.light .vpc-opening::before{display:none}
+:root.light .vpc-band :is(.hero-text h1 span,.hero-stat strong,.leadership-role){color:var(--atlas-section-green)}
+:root.light .vpc-band .hero-stat-title{color:var(--vpc-muted-light)}
+:root.light .vpc-band .btn:not(.btn-primary){background:var(--vpc-card-light);color:var(--vpc-navy);border-color:var(--vpc-line-light)}
+:root.light .vpc-band .btn:not(.btn-primary):hover{background:var(--vpc-paper-light);border-color:var(--vpc-green)}
+:root.light .vpc-band :where(a,button):focus-visible{outline-color:var(--atlas-section-green)}
+:root.light .vpc-band .hero-avatar img{border-color:var(--vpc-line-light)}
+:root.light .vpc-band .cv-system-metrics{background:var(--vpc-paper-light)}
+:root.light .cv-atlas-gallery .cv-system-name i{color:var(--atlas-section-green);background:var(--vpc-paper-light)}
 .cv-atlas-portfolio .vpc-band :is(h1,h2){color:var(--atlas-section-green)}
 .cv-atlas-portfolio :is(#solucoes,#tecnologias,[id^="projeto-"]){scroll-margin-top:9rem}
 .cv-atlas-gallery{margin:1.25rem auto 0;max-width:50rem;}
