@@ -41,10 +41,14 @@
 :root.light .cv-atlas-gallery .cv-system-name i{color:var(--atlas-section-green);background:var(--vpc-paper-light)}
 .cv-atlas-portfolio .vpc-band :is(h1,h2){color:var(--atlas-section-green)}
 .cv-atlas-portfolio :is(#solucoes,#tecnologias,[id^="projeto-"]){scroll-margin-top:9rem}
-.cv-atlas-gallery{margin:1.25rem auto 0;max-width:50rem;}
-.cv-atlas-gallery .cv-system-stage{max-width:43rem}
+.cv-atlas-gallery{margin:1.25rem auto 0;max-width:56rem}
+.cv-atlas-gallery .cv-system-stage{max-width:54rem}
+.cv-atlas-gallery[data-enhanced] .cv-system-stage{
+  --cv-step-width:clamp(1.875rem,9cqi,2.625rem);
+  grid-template-columns:var(--cv-step-width) minmax(0,1fr) var(--cv-step-width);
+  gap:clamp(.3rem,1.8cqi,1rem);
+}
 .cv-atlas-gallery .cv-system-card{border-radius:1rem}
-.cv-atlas-gallery .cv-system-name{margin:0;color:#071b45;background:#fff;text-align:left;justify-content:flex-start;padding-inline:clamp(.65rem,2.25cqi,1.25rem);font-size:clamp(.85rem,2.8cqi,1.1rem)}
 .cv-atlas-gallery .cv-system-name i{display:grid;place-items:center;width:clamp(26px,7cqi,40px);height:clamp(26px,7cqi,40px);color:var(--vpc-green);border-radius:.4rem;background:#eff7e8;font-size:clamp(.9rem,3.5cqi,1.24rem);flex:none}
 .cv-atlas-gallery .cv-system-intro{justify-content:flex-start}
 .cv-atlas-gallery .cv-system-intro p{margin:0}
@@ -65,12 +69,11 @@
 .cv-atlas-gallery .cv-system-step:disabled{opacity:.4;cursor:default}
 .cv-atlas-gallery [hidden]{display:none!important}
 .cv-atlas-position{margin:.28rem 0 0;text-align:center;font-size:.78rem;color:var(--muted);min-height:1.5em}
-.cv-atlas-gallery[data-enhanced] .cv-system-card{width:77%;min-height:clamp(22rem,100cqi,31rem);cursor:inherit}
+/* A quarta camada ocupa até 70% da largura do card a partir do centro.
+   Com o card a 70% da coluna, a pilha fica inteira entre as setas. */
+.cv-atlas-gallery[data-enhanced] .cv-system-card{width:70%;min-height:clamp(22rem,100cqi,31rem);cursor:inherit}
 .cv-atlas-gallery[data-enhanced] .cv-system-card:not([data-active]){pointer-events:none}
 @media(max-width:520px){
- .cv-atlas-gallery[data-enhanced] .cv-system-stage{grid-template-columns:28px minmax(0,1fr) 28px;gap:4px}
- .cv-atlas-gallery[data-enhanced] .cv-system-card{width:84%}
- .cv-atlas-gallery .cv-system-stage>.cv-system-step{min-width:28px}
  .cv-atlas-gallery .cv-system-intro{padding:.66rem .52rem}
 }
 @media print {
@@ -103,5 +106,5 @@
 @media(max-width:720px){.cv-footer-top{grid-template-columns:1fr;gap:1.8rem;padding-block:2.2rem 1.6rem}.cv-footer-legal{flex-direction:column}.cv-vpc-footer .cv-footer-shell{width:calc(100% - 2rem)}}
 
 /* Wordmarks used in the source navbars when no pictogram is supplied. */
-.cv-atlas-gallery .cv-system-name .cv-app-wordmark{flex:none;white-space:nowrap;padding:.22em .38em;color:#fff;background:#142c32;border-radius:.24rem;font-size:.73em;font-weight:800;letter-spacing:.035em}
+.cv-atlas-gallery .cv-system-name .cv-app-wordmark{flex:none;white-space:nowrap;padding:.22em .38em;color:#fff;background:#142c32;border-radius:.24rem;font-size:calc(var(--cv-app-title-size) * .73);font-weight:800;letter-spacing:.035em}
 #projeto-estadualizacao .cv-system-name .cv-app-wordmark{background:#071b45}

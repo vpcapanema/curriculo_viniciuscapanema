@@ -10,23 +10,40 @@
   const status = gallery.querySelector('[role=status]');
   let active = 0, filtered = cards, drag = null;
   const pt = document.documentElement.lang.startsWith('pt');
+  // Cada camada desloca 7,5% e reduz 5% para expor uma faixa de 5% do card anterior.
+  const layers = [
+    { offset: 0, scale: 1, opacity: 1 },
+    { offset: 7.5, scale: .95, opacity: .92 },
+    { offset: 15, scale: .90, opacity: .84 },
+    { offset: 22.5, scale: .85, opacity: .76 },
+    { offset: 30, scale: .80, opacity: .68 },
+  ];
+
   const render = () => {
     const n = filtered.length;
-    if (!n) return;
     cards.forEach(card => {
-      const i = filtered.indexOf(card);
-      if (i < 0) { card.hidden = true; card.inert = true; card.removeAttribute('data-active'); return; }
-      const ahead = (i - active + n) % n;
+      const index = filtered.indexOf(card);
+      if (index < 0) {
+        card.hidden = true;
+        card.inert = true;
+        card.removeAttribute('data-active');
+        return;
+      }
+
+      const ahead = (index - active + n) % n;
       const distance = ahead > n / 2 ? ahead - n : ahead;
       const layer = Math.abs(distance);
+      const appearance = layers[layer];
       const front = layer === 0;
-      card.hidden = layer > 2;
+      card.hidden = !appearance;
       card.inert = !front;
       card.toggleAttribute('data-active', front);
-      card.style.setProperty('--deck-x', (Math.sign(distance) * ([0, 10, 18][layer] || 0))+'%');
-      card.style.setProperty('--deck-scale', [1, .94, .88][layer] || .88);
-      card.style.setProperty('--deck-opacity', [1, .83, .58][layer] || 0);
-      card.style.setProperty('--deck-z', 3-layer);
+      if (!appearance) return;
+
+      card.style.setProperty('--deck-x', Math.sign(distance) * appearance.offset + '%');
+      card.style.setProperty('--deck-scale', appearance.scale);
+      card.style.setProperty('--deck-opacity', appearance.opacity);
+      card.style.setProperty('--deck-z', layers.length - layer);
     });
     dots.forEach(button => {
       const i = filtered.findIndex(card => card.dataset.project === button.dataset.projectSelect);
@@ -34,7 +51,12 @@
       button.setAttribute('aria-pressed', String(i === active));
     });
     arrows.forEach(button => { button.disabled = n < 2; });
-    const title = filtered[active].querySelector('h3').textContent.trim();
+    if (!n) {
+      status.textContent = pt ? 'Nenhuma aplicação neste filtro.' : 'No applications match this filter.';
+      return;
+    }
+    const heading = filtered[active].querySelector('.cv-app-title') ?? filtered[active].querySelector('h3');
+    const title = heading.textContent.trim();
     status.textContent = pt ? `${active+1} de ${n} · ${title}` : `${active+1} of ${n} · ${title}`;
   };
   const step = offset => {

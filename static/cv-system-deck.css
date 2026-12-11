@@ -1,4 +1,20 @@
-/* VPC Área do conhecimento: branded heading, product image, copy and layered motion. */
+/* Assinaturas dos aplicativos usadas no currículo e no portfólio. */
+@font-face {
+  font-family:"VPC Montserrat";src:url("./fonts/montserrat/montserrat-normal.woff2") format("woff2");
+  font-style:normal;font-weight:500 800;font-display:swap;
+}
+@font-face {
+  font-family:"VPC Montserrat";src:url("./fonts/montserrat/montserrat-italic.woff2") format("woff2");
+  font-style:italic;font-weight:600 800;font-display:swap;
+}
+@font-face {
+  font-family:"VPC Rawline";src:url("./fonts/rawline/rawline-500.woff2") format("woff2");
+  font-style:normal;font-weight:500;font-display:swap;
+}
+@font-face {
+  font-family:"VPC Rawline";src:url("./fonts/rawline/rawline-900.woff2") format("woff2");
+  font-style:normal;font-weight:900;font-display:swap;
+}
 .cv-system-section{scroll-margin-top:6rem;container-type:inline-size}
 .cv-system-section .cv-system-kicker{margin:0 0 1rem;color:var(--muted);font-size:.83rem}
 .cv-system-stage{margin-inline:auto;width:100%;max-width:30rem}
@@ -25,13 +41,30 @@
 .cv-system-section[data-enhanced] .cv-system-card[data-active]{border-color:#67b900;box-shadow:0 12px 28px rgb(7 27 69 / 22%)}
 .cv-system-card:focus-visible,.cv-system-toolbar button:focus-visible,.cv-system-footer button:focus-visible,.cv-system-step:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .cv-system-name{
-  align-self:stretch;display:flex;align-items:center;justify-content:center;gap:.55rem;
-  background:#fff;color:#071b45;
-  min-height:62px;padding:.65rem .6rem;flex-shrink:0;
-  font-size:clamp(.83rem,4.4cqi,1.11rem);line-height:1.12;font-weight:800;letter-spacing:.015em
+  --cv-app-title-size:clamp(.83rem,4.2cqi,1.12rem);
+  --cv-app-icon-size:calc(var(--cv-app-title-size) * 3.03);
+  box-sizing:border-box;align-self:stretch;display:flex;align-items:center;flex:none;
+  gap:calc(var(--cv-app-title-size) * .65);height:clamp(7.75rem,26cqi,8.25rem);
+  margin:0;padding:0 clamp(.6rem,3cqi,1.3rem);background:#fff;color:#1c3d59;text-align:left;
 }
-.cv-system-name img{width:clamp(26px,9.7cqi,40px);height:clamp(26px,9.7cqi,40px);object-fit:contain;flex:none;border-radius:5px;background:#fff}
-.cv-system-name>span{max-width:100%;overflow-wrap:anywhere}
+.cv-system-name img{width:var(--cv-app-icon-size);height:var(--cv-app-icon-size);object-fit:contain;flex:none}
+.cv-app-signature{display:flex;flex-direction:column;gap:calc(var(--cv-app-title-size) * .25);min-width:0}
+.cv-app-title{
+  color:#1c3d59;font:800 var(--cv-app-title-size)/1.08 "VPC Montserrat",Arial,sans-serif;
+  letter-spacing:-.01em;overflow-wrap:anywhere;
+}
+.cv-system-name[data-app-brand="sicard"] .cv-app-title{font-family:"VPC Rawline",Arial,sans-serif;font-weight:900}
+.cv-system-name[data-app-brand="fad"] .cv-app-title{font-family:"VPC Rawline",Arial,sans-serif;font-weight:500}
+.cv-system-name[data-app-brand="hazard"] .cv-app-title{font-style:italic}
+.cv-app-green{color:#2a9450}
+.cv-app-rule{
+  width:calc(var(--cv-app-title-size) * 1.59);height:max(3px,calc(var(--cv-app-title-size) * .144));
+  border-radius:2px;background:#2a9450;
+}
+.cv-app-descriptor{
+  color:#2f4656;font:500 clamp(.48rem,1.85cqi,.58rem)/1.35 "VPC Montserrat",Arial,sans-serif;
+  letter-spacing:.13em;text-transform:uppercase;overflow-wrap:anywhere;
+}
 .cv-system-media{width:100%;aspect-ratio:16/9;display:block;flex:none;overflow:hidden;background:#071b45}
 .cv-system-media img{display:block;width:100%;height:100%;object-fit:cover}
 .cv-system-intro{width:100%;display:flex;flex:1 0 auto;flex-direction:column;justify-content:center;gap:.46rem;padding:.8rem clamp(.55rem,3.2cqi,.9rem);box-sizing:border-box}
