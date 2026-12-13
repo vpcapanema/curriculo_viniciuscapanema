@@ -189,3 +189,12 @@
  .pf-areas .pf-area{padding-left:0}
 }
 @media (prefers-reduced-motion:reduce){.pf-areas .pf-entra{animation-duration:.01ms}}
+
+/* Tecnologias & Competências e responsável técnico numa única seção. */
+.cv-atlas-portfolio .pf-perfil{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.cv-atlas-portfolio .pf-perfil>.panel{margin:0}
+.cv-atlas-portfolio .pf-perfil .leadership{grid-template-columns:110px minmax(0,1fr);align-items:start}
+.cv-atlas-portfolio .pf-perfil .leadership img{width:110px;height:110px}
+.cv-atlas-portfolio .pf-perfil .leadership p:not(.leadership-role){text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto}
+@media (max-width:1020px){.cv-atlas-portfolio .pf-perfil{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.cv-atlas-portfolio .pf-perfil .leadership{grid-template-columns:1fr;text-align:center}.cv-atlas-portfolio .pf-perfil .leadership img{margin:auto}}
