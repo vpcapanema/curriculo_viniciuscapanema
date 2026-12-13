@@ -181,3 +181,8 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { gap: 2px; }
   .nav.cv-vpc-header:has(.cv-menu-area) { --cv-menu-top: -14px; }
 }
+/* "Menu" com a altura de maiúscula igual à do símbolo (16px; Arial: 0,716 em). */
+@media (min-width: 721px) {
+  .nav.cv-vpc-header .cv-menu-label { font-size: calc(16px / .716); line-height: 1; padding-bottom: 0; overflow: visible; top: 1px; }
+  .nav.cv-vpc-header .cv-menu-label::after { bottom: -.3rem; }
+}
