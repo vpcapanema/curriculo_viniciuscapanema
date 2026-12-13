@@ -97,7 +97,7 @@
 :root:not(.light) .cv-theme-control .cv-theme-sun { display: block; }
 /* Currículo no celular: identificação à esquerda e controles à direita. */
 @media (max-width: 700px) {
-  .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-inline-offset: 0px; }
+  .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-inline-offset: 0px; --vpc-controls-block-offset: 5px; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { justify-content: flex-start; }
   .nav.cv-vpc-header:has(.cv-menu-area) .logo { align-items: flex-start; text-align: left; }
   .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { justify-content: flex-start; }
@@ -105,5 +105,26 @@
   /* O menu não faz parte da linha de controles: fica no canto superior direito. */
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { position: relative; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: static; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: absolute; top: 12px; right: 14px; }
+  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: absolute; top: 5px; right: 14px; }
+  /* Identificação em coluna (e-mail e, abaixo, local); controles em duas
+     linhas à direita: Portfólio e Baixar CV na linha do e-mail, idiomas e
+     tema na linha do local. */
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 8px; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { flex-direction: column; align-items: flex-start; gap: var(--cv-meta-gap, 10px); }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-areas: "port cv cv" ". lang tema";
+    justify-content: end;
+    justify-items: end;
+    align-items: center;
+    column-gap: 4px;
+    row-gap: var(--cv-controls-row-gap, 0px);
+    width: auto;
+    margin-bottom: var(--cv-controls-bottom, 0px);
+  }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-text-control[href*="portfolio"] { grid-area: port; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-text-control[download] { grid-area: cv; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { grid-area: lang; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-theme-control { grid-area: tema; }
 }
