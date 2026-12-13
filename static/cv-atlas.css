@@ -108,3 +108,8 @@
 /* Wordmarks used in the source navbars when no pictogram is supplied. */
 .cv-atlas-gallery .cv-system-name .cv-app-wordmark{flex:none;white-space:nowrap;padding:.22em .38em;color:#fff;background:#142c32;border-radius:.24rem;font-size:calc(var(--cv-app-title-size) * .73);font-weight:800;letter-spacing:.035em}
 #projeto-estadualizacao .cv-system-name .cv-app-wordmark{background:#071b45}
+/* Card inteiro como link: a área do link do rodapé cobre o card todo. */
+.cv-atlas-gallery .cv-atlas-card .cv-atlas-open::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit}
+.cv-atlas-gallery .cv-atlas-card .cv-atlas-open{-webkit-user-drag:none}
+.cv-atlas-gallery .cv-atlas-card .cv-atlas-open:focus-visible{outline:none}
+.cv-atlas-gallery .cv-atlas-card:has(.cv-atlas-open:focus-visible){outline:2px solid var(--accent);outline-offset:3px}

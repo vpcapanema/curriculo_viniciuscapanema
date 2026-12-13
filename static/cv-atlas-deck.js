@@ -8,7 +8,7 @@
   const filters = [...document.querySelectorAll('.filter-pill[data-filter]')];
   const arrows = [...gallery.querySelectorAll('[data-step]')];
   const status = gallery.querySelector('[role=status]');
-  let active = 0, filtered = cards, drag = null;
+  let active = 0, filtered = cards, drag = null, swiped = false;
   const pt = document.documentElement.lang.startsWith('pt');
   // Cada camada desloca 7,5% e reduz 5% para expor uma faixa de 5% do card anterior.
   const layers = [
@@ -90,14 +90,17 @@
     if (e.target.matches('.cv-atlas-open')) filtered[active].querySelector('.cv-atlas-open')?.focus({preventScroll:true});
   });
   deck.addEventListener('pointerdown', e => {
-    if (e.isPrimary && e.button === 0 && !e.target.closest('a')) drag = { id:e.pointerId, x:e.clientX, y:e.clientY };
+    if (e.isPrimary && e.button === 0 && !e.target.closest('a:not(.cv-atlas-open)')) drag = { id:e.pointerId, x:e.clientX, y:e.clientY };
   });
   window.addEventListener('pointerup', e => {
     if (drag?.id !== e.pointerId) return;
     const dx=e.clientX-drag.x, dy=e.clientY-drag.y; drag=null;
-    if (Math.abs(dx)>50 && Math.abs(dx)>Math.abs(dy)) step(dx<0?1:-1);
+    if (Math.abs(dx)>50 && Math.abs(dx)>Math.abs(dy)) { step(dx<0?1:-1); swiped=true; setTimeout(()=>{swiped=false;},0); }
   });
   window.addEventListener('pointercancel', () => {drag=null;});
+  // O card inteiro e o link: um arraste troca o card sem abrir o link.
+  deck.addEventListener('click', e => { if (swiped) { e.preventDefault(); e.stopPropagation(); swiped=false; } }, true);
+  deck.addEventListener('dragstart', e => { if (e.target.closest('.cv-atlas-open')) e.preventDefault(); });
   const initial = cards.findIndex(card => '#'+card.id === location.hash);
   if (initial>=0) active=initial;
   gallery.setAttribute('data-enhanced','');
