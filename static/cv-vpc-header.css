@@ -115,12 +115,17 @@
      o painel abre alinhado à direita do bloco de controles. */
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: relative; }
   .nav.cv-vpc-header .nav-actions .cv-menu-area { position: static; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-toggle { position: absolute; left: auto; right: calc(2px - .2rem); bottom: calc(100% + var(--cv-menu-lift, 2.5px)); }
+  .nav.cv-vpc-header .nav-actions .cv-menu-toggle { position: absolute; left: auto; right: calc(2px - .2rem); bottom: calc(100% + var(--cv-menu-lift, 16px)); }
   /* Identificação em coluna (e-mail e, abaixo, local); controles em duas
      linhas à direita: Portfólio e Baixar CV na linha do e-mail, idiomas e
      tema na linha do local. */
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 8px; }
   .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { flex-direction: column; align-items: flex-start; gap: var(--cv-meta-gap, 10px); }
+  /* Mesmo espaço visível (10px) entre nome, cargo, e-mail e local. */
+  .nav.cv-vpc-header:has(.cv-menu-area) .logo { gap: 10px; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .logo-name { margin-bottom: 1.5px; }
+  /* Linhas do ícone do menu alinhadas à direita. */
+  .nav.cv-vpc-header:has(.cv-menu-area) .cv-menu-icon i { left: auto; right: 0; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions {
     display: grid;
     grid-template-columns: auto auto auto;
