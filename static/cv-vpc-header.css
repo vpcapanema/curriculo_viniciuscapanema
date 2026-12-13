@@ -187,12 +187,5 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-actions .cv-menu-toggle { top: -9px; }
 }
 
-/* Portfólio: o menu segue só as regras da navbar da VPC (horizontal acima de
-   1320px). Enquanto ele está aberto, nome e slogan da marca saem de cena para o
-   painel não se sobrepor a eles; o símbolo permanece. */
-@media (min-width: 1321px) {
-  .cv-atlas-portfolio .nav.cv-vpc-header :is(.brand-lockup-name, .brand-lockup-slogan) { transition: opacity 200ms ease; }
-  .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-panel[data-open="true"]) :is(.brand-lockup-name, .brand-lockup-slogan) { opacity: 0; }
-}
 /* Sublinhado dos itens do menu: invisível em repouso (evita resto de 1px por arredondamento). */
 .nav.cv-vpc-header .cv-menu-panel a:not(:hover):not(:focus-visible)::after { opacity: 0; }
