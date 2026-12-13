@@ -104,8 +104,11 @@
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { justify-content: flex-end; }
   /* O menu não faz parte da linha de controles: fica no canto superior direito. */
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { position: relative; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: static; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: absolute; top: 5px; right: 14px; }
+  /* Menu na linha do nome, com o ícone alinhado à borda esquerda de Portfólio;
+     o painel abre alinhado à direita do bloco de controles. */
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: relative; }
+  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: static; }
+  .nav.cv-vpc-header .nav-actions .cv-menu-toggle { position: absolute; left: -1px; bottom: calc(100% + var(--cv-menu-lift, 2.5px)); }
   /* Identificação em coluna (e-mail e, abaixo, local); controles em duas
      linhas à direita: Portfólio e Baixar CV na linha do e-mail, idiomas e
      tema na linha do local. */
