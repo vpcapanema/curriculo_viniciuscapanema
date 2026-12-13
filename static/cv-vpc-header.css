@@ -171,7 +171,7 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
 
 /* Botão do menu: símbolo à esquerda e nome à direita. */
 .nav.cv-vpc-header .cv-menu-toggle { flex-direction: row-reverse; padding-left: .2rem; padding-right: .8rem; }
-.nav.cv-vpc-header .cv-menu-label { margin-right: 0; margin-left: .8rem; }
+.nav.cv-vpc-header .cv-menu-label { margin-right: 0; margin-left: 6px; }
 .nav.cv-vpc-header .cv-menu-toggle[aria-expanded="true"] .cv-menu-label { margin-left: 0; }
 @media (max-width: 720px) { .nav.cv-vpc-header .cv-menu-toggle { padding-right: .2rem; } }
 /* Desktop: espaçamento uniforme no grupo de controles — 8px entre elementos,
