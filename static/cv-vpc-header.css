@@ -91,7 +91,7 @@
   .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-block-offset: 25px; }
   /* Desktop: menu acima dos controles, com "Menu" alinhado à borda esquerda de Portfólio. */
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: relative; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-menu-area { position: absolute; left: calc(var(--vpc-controls-inline-offset) + 2px - .8rem); top: var(--cv-menu-top, -13px); }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-menu-area { position: absolute; left: calc(var(--vpc-controls-inline-offset) + 2px - .2rem); top: var(--cv-menu-top, -13px); }
 }
 @media (max-width: 480px) {
   .nav.cv-vpc-header {
@@ -168,3 +168,9 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-inner { padding-inline: 14px; }
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-actions .cv-menu-toggle { min-width: 0; min-height: 0; }
 }
+
+/* Botão do menu: símbolo à esquerda e nome à direita. */
+.nav.cv-vpc-header .cv-menu-toggle { flex-direction: row-reverse; padding-left: .2rem; padding-right: .8rem; }
+.nav.cv-vpc-header .cv-menu-label { margin-right: 0; margin-left: .8rem; }
+.nav.cv-vpc-header .cv-menu-toggle[aria-expanded="true"] .cv-menu-label { margin-left: 0; }
+@media (max-width: 720px) { .nav.cv-vpc-header .cv-menu-toggle { padding-right: .2rem; } }
