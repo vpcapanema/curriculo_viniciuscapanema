@@ -174,3 +174,10 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
 .nav.cv-vpc-header .cv-menu-label { margin-right: 0; margin-left: .8rem; }
 .nav.cv-vpc-header .cv-menu-toggle[aria-expanded="true"] .cv-menu-label { margin-left: 0; }
 @media (max-width: 720px) { .nav.cv-vpc-header .cv-menu-toggle { padding-right: .2rem; } }
+/* Desktop: espaçamento uniforme no grupo de controles — 8px entre elementos,
+   6px entre as bandeiras e 8px do menu à linha de botões. */
+@media (min-width: 701px) {
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { column-gap: 4px; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { gap: 2px; }
+  .nav.cv-vpc-header:has(.cv-menu-area) { --cv-menu-top: -14px; }
+}
