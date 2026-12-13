@@ -811,7 +811,7 @@ a:hover{color:var(--accent);opacity:.92}
 <script src="./static/cv-system-deck.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-vpc-menu.css?v=1">
 <script src="./static/cv-vpc-menu.js?v=1" defer></script>
-<link rel="stylesheet" href="./static/cv-vpc-header.css?v=8">
+<link rel="stylesheet" href="./static/cv-vpc-header.css?v=9">
 <script src="./static/cv-vpc-header.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-atlas.css?v=3">
 </head>
@@ -834,6 +834,29 @@ a:hover{color:var(--accent);opacity:.92}
         </button>
         <div class="cv-menu-panel" id="cv-menu-panel" role="navigation" aria-label="Navegação complementar" data-open="false" aria-hidden="true" inert>
           <ul>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><a href="./index.html">Currículo</a><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-cv" aria-label="Mostrar opções de Currículo"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-cv" data-open="false" aria-hidden="true" inert>
+            <li><a href="#cv-sintese">Síntese</a></li>
+            <li><a href="#cv-competencias">Competências-chave</a></li>
+            <li><a href="#cv-formacao">Formação acadêmica</a></li>
+            <li><a href="#cv-experiencia">Experiência profissional</a></li>
+            <li><a href="#projetos-sistemas">Projetos de sistemas</a></li>
+            <li><a href="#cv-projetos-cientificos">Projetos científicos</a></li>
+            <li><a href="#publicacoes">Publicações</a></li>
+            <li><a href="#cv-tecnologias">Tecnologias e ferramentas</a></li>
+            <li><a href="#cv-cursos">Cursos</a></li>
+            <li><a href="#cv-idiomas">Idiomas</a></li>
+          </ul></li>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><a href="https://vpc-websistemas.com.br/" target="_top">VPC-WEBSISTEMAS</a><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-vpc" aria-label="Mostrar opções de VPC-WEBSISTEMAS"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-vpc" data-open="false" aria-hidden="true" inert>
+            <li><a href="https://vpc-websistemas.com.br/" target="_top">Início</a></li>
+            <li><a href="https://vpc-websistemas.com.br/#fazemos" target="_top">O que fazemos</a></li>
+            <li><a href="https://vpc-websistemas.com.br/ita" target="_top">VPC-ITAA</a></li>
+            <li><a href="https://vpc-websistemas.com.br/#clientes" target="_top">Clientes</a></li>
+            <li><a href="https://vpc-websistemas.com.br/sobre" target="_top">Sobre a VPC</a></li>
+            <li><a href="https://vpc-websistemas.com.br/contato" target="_top">Contato comercial</a></li>
+            <li><a href="https://vpc-websistemas.com.br/privacidade" target="_top">Privacidade</a></li>
+          </ul></li>
           <li class="cv-menu-item"><div class="cv-menu-page-row"><button type="button" class="cv-menu-page-title" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact">Entre em contato</button><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact" aria-label="Mostrar opções de Entre em contato"></button></div>
           <ul class="cv-submenu-panel" id="cv-submenu-contact" data-open="false" aria-hidden="true" inert>
             <li><a href="https://www.linkedin.com/in/viniciuscapanema/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
@@ -906,7 +929,7 @@ a:hover{color:var(--accent);opacity:.92}
   <div class="vpc-band vpc-light">
 <section class="section reveal">
     <div class="card mb-24 synthesis-card">
-      <h2>Síntese</h2>
+      <h2 id="cv-sintese">Síntese</h2>
       <p>Engenheiro Florestal, Mestre e Doutor em Sensoriamento Remoto pelo INPE, com atuação em pesquisa científica aplicada, mudanças climáticas, infraestrutura, logística de transportes e desenvolvimento de geossistemas. Atua na concepção, arquitetura, desenvolvimento e implementação de aplicações geoespaciais, com fundamentação metodológica ancorada na ciência. Emprega tecnologias de código aberto, interoperabilidade orientada por padrões OGC e infraestruturas de dados geoespaciais. Desenvolveu <strong>13 aplicações web</strong> em produção, com processamento de <strong>1,36 milhão de registros geoespaciais</strong> e suporte ao monitoramento rodoviário, à inteligência territorial e à análise de risco climático em escala.</p>
       <p>Transforma problemas técnico-científicos em aplicações operacionais para monitoramento, análise e inteligência territorial. Estrutura fluxos de aquisição, integração, validação e publicação de dados, articulando sensoriamento remoto, modelagem espacial, engenharia de dados, bancos geográficos, APIs, backend e frontend. Atua com foco em rastreabilidade metodológica, desempenho analítico e entrega operacional para pesquisa aplicada, gestão e tomada de decisão.</p>
     </div>
@@ -919,7 +942,7 @@ a:hover{color:var(--accent);opacity:.92}
       <aside class="content">
         <!-- Competências-chave -->
         <div class="card mb-24">
-          <h2 class="mb-16">Competências‑chave</h2>
+          <h2 id="cv-competencias" class="mb-16">Competências‑chave</h2>
           <div class="grid">
             <div class="mini-card">
               <div class="competency-header" onclick="toggleCompetency(this)">
@@ -1014,7 +1037,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Idiomas -->
         <div class="card mb-24">
-          <h2 class="mb-16">Idiomas</h2>
+          <h2 id="cv-idiomas" class="mb-16">Idiomas</h2>
           <ul class="ul">
             <li><strong>Inglês</strong> — Avançado (leitura, escrita, conversação)</li>
             <li><strong>Espanhol</strong> — Intermediário</li>
@@ -1023,7 +1046,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Cursos -->
         <div class="card mb-24">
-          <h2 class="mb-16">Cursos</h2>
+          <h2 id="cv-cursos" class="mb-16">Cursos</h2>
           <ul class="timeline">
             <li class="card-item">
               <h3 onclick="toggleTimeline(this)">Georreferenciamento & Topografia</h3>
@@ -1079,7 +1102,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Projetos -->
         <div class="card">
-          <h2 class="mb-16">Projetos científicos</h2>
+          <h2 id="cv-projetos-cientificos" class="mb-16">Projetos científicos</h2>
           <ul class="timeline">
             <li class="card-item">
               <h3><a href="https://www.funcate.org.br/msa" rel="noopener noreferrer" target="_blank">Monitoramento Ambiental por Satélite (INPE)</a></h3>
@@ -1240,7 +1263,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Tecnologias & Ferramentas -->
         <div class="card tech-card">
-          <h2 class="mb-16">Tecnologias & Ferramentas</h2>
+          <h2 id="cv-tecnologias" class="mb-16">Tecnologias & Ferramentas</h2>
           <p class="text-muted mb-16"><strong>Banco de dados:</strong> PostgreSQL, PostGIS e SQL para modelagem e consultas espaciais.</p>
           <p class="text-muted mb-16"><strong>Backend e APIs:</strong> Python e FastAPI para serviços REST e consultas geoespaciais.</p>
           <p class="text-muted mb-16"><strong>Processamento e análise de dados:</strong> Pandas, GeoPandas, GDAL/OGR e Rasterio para pipelines de dados vetoriais, raster e tabulares.</p>
@@ -1253,7 +1276,7 @@ a:hover{color:var(--accent);opacity:.92}
       <main class="content">
         <!-- Formação Acadêmica -->
         <div class="card mb-24">
-          <h2 class="mb-16">Formação Acadêmica</h2>
+          <h2 id="cv-formacao" class="mb-16">Formação Acadêmica</h2>
           <div class="grid">
             <a class="mini-card-link" href="http://mtc-m21d.sid.inpe.br/col/sid.inpe.br/mtc-m21d/2023/02.09.18.15/doc/thisInformationItemHomePage.html" rel="noopener noreferrer" target="_blank">
               <div class="mini-card">
@@ -1284,7 +1307,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Experiência Profissional (já completa) -->
         <div class="card mb-24">
-          <h2 class="mb-16">Experiência Profissional</h2>
+          <h2 id="cv-experiencia" class="mb-16">Experiência Profissional</h2>
           <div class="timeline">
             <div class="timeline-item">
               <h3 onclick="toggleTimeline(this)"><span class="expand-icon">▶</span>SEMIL/SP — Engenheiro de Dados</h3>

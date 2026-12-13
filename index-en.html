@@ -607,7 +607,7 @@ a:hover{color:var(--accent);opacity:.92}
 <script src="./static/cv-system-deck.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-vpc-menu.css?v=1">
 <script src="./static/cv-vpc-menu.js?v=1" defer></script>
-<link rel="stylesheet" href="./static/cv-vpc-header.css?v=8">
+<link rel="stylesheet" href="./static/cv-vpc-header.css?v=9">
 <script src="./static/cv-vpc-header.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-atlas.css?v=3">
 </head>
@@ -630,6 +630,29 @@ a:hover{color:var(--accent);opacity:.92}
         </button>
         <div class="cv-menu-panel" id="cv-menu-panel" role="navigation" aria-label="Additional navigation" data-open="false" aria-hidden="true" inert>
           <ul>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><a href="./index-en.html">Resume</a><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-cv" aria-label="Show options for Resume"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-cv" data-open="false" aria-hidden="true" inert>
+            <li><a href="#cv-sintese">Summary</a></li>
+            <li><a href="#cv-competencias">Core competencies</a></li>
+            <li><a href="#cv-formacao">Education</a></li>
+            <li><a href="#cv-experiencia">Professional experience</a></li>
+            <li><a href="#technology-projects">Technology projects</a></li>
+            <li><a href="#cv-projetos-cientificos">Research projects</a></li>
+            <li><a href="#publicacoes">Publications</a></li>
+            <li><a href="#cv-tecnologias">Technologies and tools</a></li>
+            <li><a href="#cv-cursos">Courses and certifications</a></li>
+            <li><a href="#cv-idiomas">Languages</a></li>
+          </ul></li>
+          <li class="cv-menu-item"><div class="cv-menu-page-row"><a href="https://vpc-websistemas.com.br/" target="_top">VPC-WEBSISTEMAS</a><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-vpc" aria-label="Show options for VPC-WEBSISTEMAS"></button></div>
+          <ul class="cv-submenu-panel" id="cv-submenu-vpc" data-open="false" aria-hidden="true" inert>
+            <li><a href="https://vpc-websistemas.com.br/" target="_top">Home</a></li>
+            <li><a href="https://vpc-websistemas.com.br/#fazemos" target="_top">What we do</a></li>
+            <li><a href="https://vpc-websistemas.com.br/ita" target="_top">VPC-ITAA</a></li>
+            <li><a href="https://vpc-websistemas.com.br/#clientes" target="_top">Clients</a></li>
+            <li><a href="https://vpc-websistemas.com.br/sobre" target="_top">About VPC</a></li>
+            <li><a href="https://vpc-websistemas.com.br/contato" target="_top">Business contact</a></li>
+            <li><a href="https://vpc-websistemas.com.br/privacidade" target="_top">Privacy</a></li>
+          </ul></li>
           <li class="cv-menu-item"><div class="cv-menu-page-row"><button type="button" class="cv-menu-page-title" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact">Contact</button><button type="button" class="cv-submenu-toggle" data-cv-submenu aria-expanded="false" aria-controls="cv-submenu-contact" aria-label="Show Contact"></button></div>
           <ul class="cv-submenu-panel" id="cv-submenu-contact" data-open="false" aria-hidden="true" inert>
             <li><a href="https://www.linkedin.com/in/viniciuscapanema/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
@@ -675,7 +698,7 @@ a:hover{color:var(--accent);opacity:.92}
   <div class="vpc-band vpc-light">
 <section class="section reveal">
     <div class="card mb-24 synthesis-card">
-      <h2>Summary</h2>
+      <h2 id="cv-sintese">Summary</h2>
       <p>Forest Engineer with an M.Sc. and a Ph.D. in Remote Sensing from INPE, experienced in applied scientific research, climate change, infrastructure, transport logistics, and geospatial systems development. Designs, architects, develops, and implements geospatial applications grounded in scientific methodology. Uses an open-source technology stack, OGC-based interoperability, and geospatial data infrastructures. Has developed <strong>13 production web applications</strong>, processed <strong>1.36 million geospatial records</strong>, and supported road monitoring, territorial intelligence, and climate-risk analysis at scale.</p>
       <p>Transforms technical and scientific problems into operational applications for monitoring, analysis, and territorial intelligence. Structures data acquisition, integration, validation, and publication workflows by combining remote sensing, spatial modeling, data engineering, geospatial databases, APIs, back-end systems, and front-end interfaces. Focuses on methodological traceability, analytical performance, and operational delivery for applied research, management, and decision-making.</p>
     </div>
@@ -688,7 +711,7 @@ a:hover{color:var(--accent);opacity:.92}
       <aside class="content">
         <!-- Core Competencies -->
         <div class="card mb-24">
-          <h2 class="mb-16">Core Competencies</h2>
+          <h2 id="cv-competencias" class="mb-16">Core Competencies</h2>
           <div class="grid">
             <div class="mini-card">
               <div class="competency-header" onclick="toggleCompetency(this)">
@@ -783,7 +806,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Languages -->
         <div class="card mb-24">
-          <h2 class="mb-16">Languages</h2>
+          <h2 id="cv-idiomas" class="mb-16">Languages</h2>
           <ul class="ul">
             <li><strong>English</strong> — Advanced (reading, writing, conversation)</li>
             <li><strong>Spanish</strong> — Intermediate</li>
@@ -792,7 +815,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Courses -->
         <div class="card mb-24">
-          <h2 class="mb-16">Courses & Certifications</h2>
+          <h2 id="cv-cursos" class="mb-16">Courses & Certifications</h2>
           <ul class="timeline">
             <li class="card-item">
               <h3 onclick="toggleTimeline(this)">Georeferencing & Surveying</h3>
@@ -848,7 +871,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Projects -->
         <div class="card">
-          <h2 class="mb-16">Research projects</h2>
+          <h2 id="cv-projetos-cientificos" class="mb-16">Research projects</h2>
           <ul class="timeline">
             <li class="card-item">
               <h3><a href="https://www.funcate.org.br/msa" rel="noopener noreferrer" target="_blank">Satellite-Based Environmental Monitoring (INPE)</a></h3>
@@ -1009,7 +1032,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Technologies & Tools -->
         <div class="card tech-card">
-          <h2 class="mb-16">Technologies & Tools</h2>
+          <h2 id="cv-tecnologias" class="mb-16">Technologies & Tools</h2>
           <p class="text-muted mb-16"><strong>Databases:</strong> PostgreSQL, PostGIS and SQL for data modeling and spatial queries.</p>
           <p class="text-muted mb-16"><strong>Backend and APIs:</strong> Python and FastAPI for REST services and geospatial queries.</p>
           <p class="text-muted mb-16"><strong>Data processing and analysis:</strong> Pandas, GeoPandas, GDAL/OGR and Rasterio for vector, raster and tabular data pipelines.</p>
@@ -1022,7 +1045,7 @@ a:hover{color:var(--accent);opacity:.92}
       <main class="content">
         <!-- Education -->
         <div class="card mb-24">
-          <h2 class="mb-16">Education</h2>
+          <h2 id="cv-formacao" class="mb-16">Education</h2>
           <div class="grid">
             <a class="mini-card-link" href="http://mtc-m21d.sid.inpe.br/col/sid.inpe.br/mtc-m21d/2023/02.09.18.15/doc/thisInformationItemHomePage.html" rel="noopener noreferrer" target="_blank">
               <div class="mini-card">
@@ -1053,7 +1076,7 @@ a:hover{color:var(--accent);opacity:.92}
 
         <!-- Professional Experience -->
         <div class="card mb-24">
-          <h2 class="mb-16">Professional Experience</h2>
+          <h2 id="cv-experiencia" class="mb-16">Professional Experience</h2>
           <div class="timeline">
             <div class="timeline-item">
               <h3 onclick="toggleTimeline(this)"><span class="expand-icon">▶</span>SEMIL/SP — Data Engineer</h3>

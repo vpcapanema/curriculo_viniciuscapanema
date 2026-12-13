@@ -143,3 +143,5 @@
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { grid-area: lang; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-theme-control { grid-area: tema; }
 }
+/* Âncoras do menu: a seção não fica sob o cabeçalho fixo. */
+h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-margin-top: 140px; }
