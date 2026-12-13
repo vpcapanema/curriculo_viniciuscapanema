@@ -167,7 +167,7 @@
    conhecimento à esquerda e pilha de cards à direita (frente + 2 de cada lado). */
 .cv-atlas-gallery.pf-areas{--pf-blue:#11b8d8;--pf-strong:#fff;--pf-green:#8dd500;--pf-line:rgb(255 255 255/18%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto auto;column-gap:clamp(2.5rem,5vw,5rem);align-items:stretch;max-width:none;margin-top:2.4rem}
 :root.light .vpc-zebra-white .cv-atlas-gallery.pf-areas{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#67b900;--pf-line:#dce5ec}
-.pf-areas .pf-area{grid-column:1;grid-row:1 / 3;align-self:center;padding-left:clamp(1rem,5vw,4rem)}
+.pf-areas .pf-area{grid-column:1;grid-row:1;align-self:center;padding-left:clamp(1rem,5vw,4rem)}
 .pf-areas .pf-area-kicker{margin:0 0 1.15rem;color:var(--pf-blue);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .pf-areas .pf-area-troca h3{max-width:17ch;margin:0 0 1.1rem;color:var(--pf-strong);font-size:clamp(2.1rem,3.8vw,3.65rem);font-weight:800;letter-spacing:-.045em;line-height:1.15}
 .pf-areas .pf-area-troca p{max-width:54ch;margin:0 0 .9rem;color:var(--muted);font-size:1.06rem;line-height:1.7;text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto}
@@ -207,3 +207,17 @@
 .cv-atlas-portfolio .pf-perfil .leadership p:not(.leadership-role){text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto}
 @media (max-width:1020px){.cv-atlas-portfolio .pf-perfil{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:720px){.cv-atlas-portfolio .pf-perfil .leadership{grid-template-columns:1fr;text-align:center}.cv-atlas-portfolio .pf-perfil .leadership img{margin:auto}}
+
+/* Cards com a altura do trecho "Área do conhecimento" → tracinhos (medida em cv-atlas-deck.js):
+   a imagem cede espaço e os números ficam numa linha. */
+@media (min-width:1021px){
+ .pf-areas[data-enhanced] .cv-system-stage{align-self:center}
+ .pf-areas[data-enhanced] .cv-system-card{height:var(--pf-card-h,auto);min-height:0}
+ .pf-areas[data-enhanced] .cv-system-name{--cv-app-icon-size:calc(var(--cv-app-title-size) * 2.4);height:auto;min-height:0;padding-block:.75rem}
+ .pf-areas[data-enhanced] .cv-system-media{flex:1 1 auto;min-height:6rem;aspect-ratio:auto}
+ .pf-areas[data-enhanced] .cv-system-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--pf-desc-linhas,4);overflow:hidden}
+ .pf-areas[data-enhanced] .cv-system-intro{flex:0 0 auto;padding-block:.6rem}
+ .pf-areas[data-enhanced] .cv-system-numbers:not(:has(>span:nth-child(4))){grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+ .pf-areas[data-enhanced] .cv-system-numbers:not(:has(>span:nth-child(4)))>span:last-child:nth-child(odd){grid-column:auto}
+}
+@media (min-width:1021px) and (max-width:1300px){.pf-areas[data-enhanced] .cv-system-card{width:80%}}

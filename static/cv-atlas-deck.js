@@ -102,8 +102,34 @@
   deck.addEventListener('click', e => { if (swiped) { e.preventDefault(); e.stopPropagation(); swiped = false; } }, true);
   deck.addEventListener('dragstart', e => { if (e.target.closest('.cv-atlas-open')) e.preventDefault(); });
 
+  // Altura dos cards = trecho de "Área do conhecimento" até os tracinhos. O
+  // texto reserva a altura da área mais longa, para o conjunto não oscilar.
+  const kicker = gallery.querySelector('.pf-area-kicker');
+  const barras = gallery.querySelector('.pf-area .cv-system-dots');
+  const empilhado = matchMedia('(max-width: 1020px)');
+  const ajustar = () => {
+    if (!troca || !kicker || !barras) return;
+    troca.style.minHeight = '';
+    if (empilhado.matches) { gallery.style.removeProperty('--pf-card-h'); return; }
+    const [h, p1, p2] = troca.children;
+    const atual = [h.textContent, p1.textContent, p2.textContent];
+    let maior = 0;
+    Object.values(areas).forEach(d => {
+      h.textContent = d.titulo; p1.textContent = d.entrega; p2.textContent = d.resultado;
+      maior = Math.max(maior, troca.offsetHeight);
+    });
+    [h.textContent, p1.textContent, p2.textContent] = atual;
+    troca.style.minHeight = maior + 'px';
+    const altura = barras.getBoundingClientRect().bottom - kicker.getBoundingClientRect().top;
+    gallery.style.setProperty('--pf-card-h', Math.round(altura) + 'px');
+  };
+  let espera = null;
+  window.addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(ajustar, 120); });
+  document.fonts?.ready.then(ajustar);
+
   const initial = cards.findIndex(card => '#' + card.id === location.hash);
   if (initial >= 0) active = initial;
   gallery.setAttribute('data-enhanced', '');
   render();
+  ajustar();
 })();
