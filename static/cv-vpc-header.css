@@ -79,7 +79,7 @@
 .cv-theme-control svg { width: 9px; height: 9px; pointer-events: none; }
 /* 701–720px: o menu mostra só o ícone (padding .2rem); alinha o ícone a Portfólio. */
 @media (min-width: 701px) and (max-width: 720px) {
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-menu-area { left: calc(var(--vpc-controls-inline-offset) + 2px - .2rem); }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-menu-area { left: calc(var(--vpc-controls-inline-offset) + 2px - .2rem); }
 }
 /* Header em linha: aproxima os três controles da borda direita da página. */
 @media (min-width: 701px) {
@@ -88,10 +88,10 @@
     --vpc-controls-inline-offset: calc(8px + max(0px, (100vw - 1364px) / 2));
   }
   /* Currículo: centro dos controles na altura da linha de e-mail e local. */
-  .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-block-offset: 25px; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) { --vpc-controls-block-offset: 25px; }
   /* Desktop: menu acima dos controles, com "Menu" alinhado à borda esquerda de Portfólio. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: relative; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: absolute; left: calc(var(--vpc-controls-inline-offset) + 2px - .8rem); top: var(--cv-menu-top, -13px); }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions { position: relative; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-menu-area { position: absolute; left: calc(var(--vpc-controls-inline-offset) + 2px - .8rem); top: var(--cv-menu-top, -13px); }
 }
 @media (max-width: 480px) {
   .nav.cv-vpc-header {
@@ -104,29 +104,29 @@
 :root:not(.light) .cv-theme-control .cv-theme-sun { display: block; }
 /* Currículo no celular: identificação à esquerda e controles à direita. */
 @media (max-width: 700px) {
-  .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-inline-offset: 0px; --vpc-controls-block-offset: 5px; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { justify-content: flex-start; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .logo { align-items: flex-start; text-align: left; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { justify-content: flex-start; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { justify-content: flex-end; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) { --vpc-controls-inline-offset: 0px; --vpc-controls-block-offset: 5px; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-inner { justify-content: flex-start; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .logo { align-items: flex-start; text-align: left; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .logo-meta { justify-content: flex-start; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions { justify-content: flex-end; }
   /* O menu não faz parte da linha de controles: fica no canto superior direito. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { position: relative; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-inner { position: relative; }
   /* Menu na linha do nome, alinhado à direita como os demais controles;
      o painel abre alinhado à direita do bloco de controles. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: relative; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: static; }
-  .nav.cv-vpc-header .nav-actions .cv-menu-toggle { position: absolute; left: auto; right: calc(2px - .2rem); bottom: calc(100% + var(--cv-menu-lift, 16px)); }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions { position: relative; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-menu-area { position: static; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-menu-toggle { position: absolute; left: auto; right: calc(2px - .2rem); bottom: calc(100% + var(--cv-menu-lift, 16px)); }
   /* Identificação em coluna (e-mail e, abaixo, local); controles em duas
      linhas à direita: Portfólio e Baixar CV na linha do e-mail, idiomas e
      tema na linha do local. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 8px; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { flex-direction: column; align-items: flex-start; gap: var(--cv-meta-gap, 10px); }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 8px; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .logo-meta { flex-direction: column; align-items: flex-start; gap: var(--cv-meta-gap, 10px); }
   /* Mesmo espaço visível (10px) entre nome, cargo, e-mail e local. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .logo { gap: 10px; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .logo-name { margin-bottom: 1.5px; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .logo { gap: 10px; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .logo-name { margin-bottom: 1.5px; }
   /* Linhas do ícone do menu alinhadas à direita. */
-  .nav.cv-vpc-header:has(.cv-menu-area) .cv-menu-icon i { left: auto; right: 0; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions {
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .cv-menu-icon i { left: auto; right: 0; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions {
     display: grid;
     grid-template-columns: auto auto auto;
     grid-template-areas: "port cv cv" ". lang tema";
@@ -138,10 +138,28 @@
     width: auto;
     margin-bottom: var(--cv-controls-bottom, 0px);
   }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-text-control[href*="portfolio"] { grid-area: port; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-text-control[download] { grid-area: cv; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { grid-area: lang; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-theme-control { grid-area: tema; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-text-control[href*="portfolio"] { grid-area: port; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-text-control[download] { grid-area: cv; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-language-selector { grid-area: lang; }
+  .nav.cv-vpc-header:has(.cv-text-control[download]) .nav-actions .cv-theme-control { grid-area: tema; }
 }
 /* Âncoras do menu: a seção não fica sob o cabeçalho fixo. */
 h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-margin-top: 140px; }
+
+/* Portfólio: menu da navbar da VPC, sempre em painel suspenso sob o botão. */
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-area { position: relative; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel { top: calc(100% + .55rem); right: 0; transform: none; min-width: 264px; max-width: calc(100vw - 28px); max-height: min(72vh, 680px); overflow: auto; padding: .55rem; background: rgb(3 16 43/97%); border: 1px solid rgb(255 255 255/14%); border-radius: .6rem; box-shadow: 0 26px 64px rgb(0 0 0/48%); transform-origin: top right; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel:not([data-open="true"]) { transform: translateY(-10px) scale(.97); }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel[data-open="true"] { transform: none; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel > ul { display: grid; gap: .1rem; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel > ul > li { transform: translateX(12px); }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-panel[data-open="true"] > ul > li { transform: none; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-page-row { justify-content: space-between; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-submenu-panel { position: static; min-width: 0; max-height: 0; padding: 0 .35rem; overflow: hidden; border: 0; box-shadow: none; background: rgb(255 255 255/4%); transform: none; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-submenu-panel[data-open="true"] { max-height: 520px; margin: .15rem 0 .35rem; padding: .35rem; }
+.cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-cta { margin: .35rem 0 0; padding: .45rem 0 0; border-left: 0; border-top: 1px solid rgb(255 255 255/12%); }
+@media (max-width: 700px) {
+  .cv-atlas-portfolio .nav.cv-vpc-header .nav-actions { width: 100%; }
+  .cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-area { order: 99; margin-left: auto; }
+  .cv-atlas-portfolio .nav.cv-vpc-header .cv-menu-toggle { padding: 0 .2rem; }
+}
