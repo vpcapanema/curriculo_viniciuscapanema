@@ -146,18 +146,6 @@
 /* Âncoras do menu: a seção não fica sob o cabeçalho fixo. */
 h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-margin-top: 140px; }
 
-/* Portfólio: mesmo menu da navbar da VPC (abre na horizontal). Quando o painel
-   horizontal encostaria na marca, usa o painel suspenso que a VPC usa em telas menores. */
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel { top: calc(100% + .55rem); right: 0; transform: none; min-width: 264px; max-width: calc(100vw - 28px); max-height: min(72vh, 680px); overflow: auto; padding: .55rem; background: rgb(3 16 43/97%); border: 1px solid rgb(255 255 255/14%); border-radius: .6rem; box-shadow: 0 26px 64px rgb(0 0 0/48%); transform-origin: top right; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel:not([data-open="true"]) { transform: translateY(-10px) scale(.97); }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel[data-open="true"] { transform: none; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel > ul { display: grid; gap: .1rem; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel > ul > li { transform: translateX(12px); }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-panel[data-open="true"] > ul > li { transform: none; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-page-row { justify-content: space-between; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-submenu-panel { position: static; min-width: 0; max-height: 0; padding: 0 .35rem; overflow: hidden; border: 0; box-shadow: none; background: rgb(255 255 255/4%); transform: none; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-submenu-panel[data-open="true"] { max-height: 520px; margin: .15rem 0 .35rem; padding: .35rem; }
-.cv-atlas-portfolio .nav.cv-vpc-header.cv-menu-compact .cv-menu-cta { margin: .35rem 0 0; padding: .45rem 0 0; border-left: 0; border-top: 1px solid rgb(255 255 255/12%); }
 /* Portfólio no celular: mesma coluna de controles do currículo (menu, botão de
    texto, idiomas e tema). A marca tem só duas linhas; a linha do menu é
    reservada no topo da coluna. */
@@ -198,3 +186,13 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-actions { align-self: stretch; align-content: end; padding-top: 0; min-height: 89px; }
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-actions .cv-menu-toggle { top: -9px; }
 }
+
+/* Portfólio: o menu segue só as regras da navbar da VPC (horizontal acima de
+   1320px). Enquanto ele está aberto, nome e slogan da marca saem de cena para o
+   painel não se sobrepor a eles; o símbolo permanece. */
+@media (min-width: 1321px) {
+  .cv-atlas-portfolio .nav.cv-vpc-header :is(.brand-lockup-name, .brand-lockup-slogan) { transition: opacity 200ms ease; }
+  .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-panel[data-open="true"]) :is(.brand-lockup-name, .brand-lockup-slogan) { opacity: 0; }
+}
+/* Sublinhado dos itens do menu: invisível em repouso (evita resto de 1px por arredondamento). */
+.nav.cv-vpc-header .cv-menu-panel a:not(:hover):not(:focus-visible)::after { opacity: 0; }

@@ -209,12 +209,11 @@ a:hover{color:var(--accent);opacity:.92}
 <link rel="stylesheet" href="./static/vpc-section-bands.css?v=1">
 <link rel="stylesheet" href="./static/cv-vpc-menu.css?v=1">
 <script src="./static/cv-vpc-menu.js?v=1" defer></script>
-<link rel="stylesheet" href="./static/cv-vpc-header.css?v=18">
-<script src="./static/cv-portfolio-nav.js?v=1" defer></script>
+<link rel="stylesheet" href="./static/cv-vpc-header.css?v=19">
 <script src="./static/cv-vpc-header.js?v=1" defer></script>
 <link rel="stylesheet" href="./static/cv-system-deck.css?v=6">
-<link rel="stylesheet" href="./static/cv-atlas.css?v=10">
-<script src="./static/cv-atlas-deck.js?v=4" defer></script>
+<link rel="stylesheet" href="./static/cv-atlas.css?v=11">
+<script src="./static/cv-atlas-deck.js?v=5" defer></script>
 </head>
 <body class="cv-atlas-portfolio" id="inicio">
   <nav class="nav cv-vpc-header cv-vpc-navbar">
@@ -295,7 +294,7 @@ a:hover{color:var(--accent);opacity:.92}
   <div class="vpc-band vpc-opening vpc-dark">
 <header class="header">
     <div class="header-copy pf-intro">
-      <p class="pf-kicker">VPC Portfolio</p>
+      <p class="pf-kicker">Vinicius Capanema's Portfolio</p>
       <h1>Project Portfolio</h1>
       <p class="pf-lead">Geospatial solutions designed to turn complex data into reliable information, territorial intelligence, and better-informed decisions.</p>
       <div class="pf-columns">
@@ -321,10 +320,18 @@ a:hover{color:var(--accent);opacity:.92}
       <h2 class="section-title">Production Solutions</h2>
     </section>
 
-    <section class="cv-system-section cv-atlas-gallery" id="projectGrid" data-portfolio-deck aria-label="Applications gallery">
+    <section class="cv-system-section cv-atlas-gallery pf-areas" id="projectGrid" data-portfolio-deck aria-label="Applications gallery">
+      <div class="pf-area">
+        <p class="pf-area-kicker">Area of expertise</p>
+        <div class="pf-area-troca" aria-live="polite"><h3></h3><p></p><p></p></div>
+        <div class="cv-system-toolbar"><div class="cv-system-dots" role="group" aria-label="Select an application">
+        <button type="button" class="cv-system-dot" data-project-select="sigma-pli" aria-label="SIGMA-PLI" aria-pressed="true" title="SIGMA-PLI"></button><button type="button" class="cv-system-dot" data-project-select="sicard" aria-label="SICARD" aria-pressed="false" title="SICARD"></button><button type="button" class="cv-system-dot" data-project-select="fad-stats" aria-label="FAD-Stats 2.0" aria-pressed="false" title="FAD-Stats 2.0"></button><button type="button" class="cv-system-dot" data-project-select="ahp" aria-label="Interactive AHP Calculator" aria-pressed="false" title="Interactive AHP Calculator"></button><button type="button" class="cv-system-dot" data-project-select="smart-router" aria-label="PLI — Smart Router" aria-pressed="false" title="PLI — Smart Router"></button><button type="button" class="cv-system-dot" data-project-select="reporta" aria-label="PLI — Reporta" aria-pressed="false" title="PLI — Reporta"></button><button type="button" class="cv-system-dot" data-project-select="hazardtrack" aria-label="PLI-HazardTrack" aria-pressed="false" title="PLI-HazardTrack"></button><button type="button" class="cv-system-dot" data-project-select="infosiga" aria-label="Infosiga SP Accidents — Exploratory Analysis" aria-pressed="false" title="Infosiga SP Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="acidentes-der" aria-label="DER Accidents — Exploratory Analysis" aria-pressed="false" title="DER Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="densidade-malha" aria-label="State Road Network Density — SP" aria-pressed="false" title="State Road Network Density — SP"></button><button type="button" class="cv-system-dot" data-project-select="aderencia" aria-label="Indicator Adherence Calculator 2.0" aria-pressed="false" title="Indicator Adherence Calculator 2.0"></button><button type="button" class="cv-system-dot" data-project-select="estadualizacao" aria-label="Road Jurisdictionalization DER/SP" aria-pressed="false" title="Road Jurisdictionalization DER/SP"></button><button type="button" class="cv-system-dot" data-project-select="fad-slope" aria-label="FAD-Slope (Google Earth Engine)" aria-pressed="false" title="FAD-Slope (Google Earth Engine)"></button><button type="button" class="cv-system-dot" data-project-select="embarcadores" aria-label="Shipper Interview Form" aria-pressed="false" title="Shipper Interview Form"></button><button type="button" class="cv-system-dot" data-project-select="consultoria" aria-label="Custom Solutions &amp; Consulting" aria-pressed="false" title="Custom Solutions &amp; Consulting"></button>
+      </div></div>
+      </div>
+      <script type="application/json" id="pf-areas">{"dados": {"titulo": "Data Governance, Structuring, and Storage", "entrega": "Data, documents, and maps gain value when they can be found, related, and reused. Structuring, metadata, access control, and traceability sustain the governance of these assets.", "resultado": "This organization preserves technical memory, makes sharing easier, and reduces reliance on scattered files and the risk of redoing studies that already exist."}, "decisao": {"titulo": "Analysis and Decision Support", "entrega": "Choosing between alternatives requires making explicit what matters and the weight of each criterion. Evidence, expert knowledge, and territorial context give consistency to the comparison, with recorded justifications.", "resultado": "This approach guides resource allocation, project selection, and the evaluation of suppliers or sites. Choices become transparent and can be revisited as needs change."}, "clima": {"titulo": "Climate Change, Natural Disasters, and Infrastructure Resilience", "entrega": "Exposure to extreme events varies with terrain, climate, and infrastructure conditions. Observation, forecasting, and history make it possible to interpret how risk evolves and to recognize situations that require attention.", "resultado": "Alerts, field records, and route analysis support team mobilization, the assessment of closures, and detour planning. The response considers the criticality of each location and the coverage of the available data."}, "territorio": {"titulo": "Statistical and Spatial Analysis and Territorial Intelligence", "entrega": "Isolated indicators show only part of reality. Statistical and spatial analysis relates phenomena, identifies concentrations, and tracks changes across territories and periods, with methods suited to each question.", "resultado": "On-demand studies and assessments support planning and scenario evaluation. Maps, charts, and exportable files make it possible to communicate results and deepen the analysis independently."}, "software": {"titulo": "Software Engineering, Integration, and Process Automation", "entrega": "A process depends on the continuity of information between people, stages, and tools. Well-defined business rules, responsibilities, and data exchanges guide the integration and automation of operations.", "resultado": "Tailored web systems and field apps make this flow possible, from extracting information from documents to handing it over between stages, reducing manual tasks, repeated data entry, and inconsistencies, with traceability."}}</script>
       <div class="cv-system-stage">
         <div class="cv-system-deck" id="portfolio-cards">
-        <article class="cv-system-card cv-atlas-card" data-project="sigma-pli" data-category="acidentes operacional" id="projeto-sigma-pli">
+        <article class="cv-system-card cv-atlas-card" data-project="sigma-pli" data-area="dados" data-category="acidentes operacional" id="projeto-sigma-pli">
           <h3 class="cv-system-name" data-app-brand="sigma">
             <img src="./static/systems/familia-pli/sigma.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -345,7 +352,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </span>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>01 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="sicard" data-category="ahp operacional" id="projeto-sicard">
+        <article class="cv-system-card cv-atlas-card" data-project="sicard" data-area="decisao" data-category="ahp operacional" id="projeto-sicard">
           <h3 class="cv-system-name" data-app-brand="sicard">
             <img src="./static/systems/familia-pli/sicard.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -366,7 +373,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </span>
                   <div class="cv-system-card-foot"><a href="./index-en.html#app-sicard" class="cv-atlas-open">View project <span aria-hidden="true">↗</span></a><span>02 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="fad-stats" data-category="operacional cloud" id="projeto-fad-stats">
+        <article class="cv-system-card cv-atlas-card" data-project="fad-stats" data-area="territorio" data-category="operacional cloud" id="projeto-fad-stats">
           <h3 class="cv-system-name" data-app-brand="fad">
             <img src="./static/systems/familia-pli/fad.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -387,7 +394,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </span>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/fad-stats/" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>03 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="ahp" data-category="ahp" id="projeto-ahp">
+        <article class="cv-system-card cv-atlas-card" data-project="ahp" data-area="decisao" data-category="ahp" id="projeto-ahp">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/ahp.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -407,7 +414,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </span>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/ahp_tool_2_0/sigma-ahp.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>04 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="smart-router" data-category="webgis operacional" id="projeto-smart-router">
+        <article class="cv-system-card cv-atlas-card" data-project="smart-router" data-area="clima" data-category="webgis operacional" id="projeto-smart-router">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/router.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -424,7 +431,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/smart-router/" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>05 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="reporta" data-category="webgis operacional" id="projeto-reporta">
+        <article class="cv-system-card cv-atlas-card" data-project="reporta" data-area="software" data-category="webgis operacional" id="projeto-reporta">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/reporta.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -441,7 +448,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/pli-reporta/" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>06 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="hazardtrack" data-category="webgis cloud operacional" id="projeto-hazardtrack">
+        <article class="cv-system-card cv-atlas-card" data-project="hazardtrack" data-area="clima" data-category="webgis cloud operacional" id="projeto-hazardtrack">
           <h3 class="cv-system-name" data-app-brand="hazard">
             <img src="./static/systems/familia-pli/hazard.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -462,7 +469,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </span>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/pli-hazardtrack/" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>07 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="infosiga" data-category="acidentes webgis" id="projeto-infosiga">
+        <article class="cv-system-card cv-atlas-card" data-project="infosiga" data-area="territorio" data-category="acidentes webgis" id="projeto-infosiga">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/infosiga.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -479,7 +486,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/acidentes_infosiga_analise_exploratoria/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>08 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="acidentes-der" data-category="acidentes webgis" id="projeto-acidentes-der">
+        <article class="cv-system-card cv-atlas-card" data-project="acidentes-der" data-area="territorio" data-category="acidentes webgis" id="projeto-acidentes-der">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/der.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -496,7 +503,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/acidentes_der_analise_exploratoria/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>09 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="densidade-malha" data-category="webgis geoprocessing" id="projeto-densidade-malha">
+        <article class="cv-system-card cv-atlas-card" data-project="densidade-malha" data-area="territorio" data-category="webgis geoprocessing" id="projeto-densidade-malha">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/densidade.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-wordmark" aria-hidden="true">PLI</span>
@@ -514,7 +521,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/densidade_de_malha/index.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>10 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="aderencia" data-category="ahp" id="projeto-aderencia">
+        <article class="cv-system-card cv-atlas-card" data-project="aderencia" data-area="decisao" data-category="ahp" id="projeto-aderencia">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/aderencia.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -531,7 +538,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/calculadora_aderencia_indicadores_2_0/home.html" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>11 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="estadualizacao" data-category="ahp geoprocessing" id="projeto-estadualizacao">
+        <article class="cv-system-card cv-atlas-card" data-project="estadualizacao" data-area="decisao" data-category="ahp geoprocessing" id="projeto-estadualizacao">
           <h3 class="cv-system-name">
             <span class="cv-app-wordmark" aria-hidden="true">DER-SP</span>
             <span class="cv-app-signature">
@@ -548,7 +555,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://vpcapanema.github.io/estadualizacao_der/" class="cv-atlas-open">Open application <span aria-hidden="true">↗</span></a><span>12 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="fad-slope" data-category="cloud geoprocessing" id="projeto-fad-slope">
+        <article class="cv-system-card cv-atlas-card" data-project="fad-slope" data-area="territorio" data-category="cloud geoprocessing" id="projeto-fad-slope">
           <h3 class="cv-system-name">
             <span class="cv-app-signature">
               <span class="cv-app-title">FAD-Slope (Google Earth Engine)</span>
@@ -564,7 +571,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://ee-viniciuspradocapanema.projects.earthengine.app/view/fad-slope" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>13 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="embarcadores" data-category="operacional geoprocessing" id="projeto-embarcadores">
+        <article class="cv-system-card cv-atlas-card" data-project="embarcadores" data-area="software" data-category="operacional geoprocessing" id="projeto-embarcadores">
           <h3 class="cv-system-name">
             <img src="./static/systems/familia-pli/embarcadores.png" alt="" width="84" height="84" decoding="async">
             <span class="cv-app-signature">
@@ -581,7 +588,7 @@ a:hover{color:var(--accent);opacity:.92}
                   </div>
                   <div class="cv-system-card-foot"><a href="https://56.125.163.194/sigma-apps/formulario-embarcadores" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Open application <span aria-hidden="true">↗</span></a><span>14 / 15</span></div>
         </article>
-        <article class="cv-system-card cv-atlas-card" data-project="consultoria" data-category="cloud" id="projeto-consultoria">
+        <article class="cv-system-card cv-atlas-card" data-project="consultoria" data-area="software" data-category="cloud" id="projeto-consultoria">
           <h3 class="cv-system-name">
             <img src="./static/brand/simbolo-vpc-satelite.png" alt="" width="40" height="40" decoding="async">
             <span class="cv-app-signature">
@@ -598,12 +605,7 @@ a:hover{color:var(--accent);opacity:.92}
           <div class="cv-system-card-foot"><a href="https://vpc-websistemas.com.br/contato" class="cv-atlas-open" rel="noopener noreferrer" target="_blank">Request a quote <span aria-hidden="true">↗</span></a><span>15 / 15</span></div>
         </article>
         </div>
-        <button class="cv-system-step" type="button" data-step="-1" aria-label="Previous application" aria-controls="portfolio-cards">‹</button>
-        <button class="cv-system-step" type="button" data-step="1" aria-label="Next application" aria-controls="portfolio-cards">›</button>
       </div>
-      <div class="cv-system-toolbar"><div class="cv-system-dots" role="group" aria-label="Select an application">
-        <button type="button" class="cv-system-dot" data-project-select="sigma-pli" aria-label="SIGMA-PLI" aria-pressed="true" title="SIGMA-PLI"></button><button type="button" class="cv-system-dot" data-project-select="sicard" aria-label="SICARD" aria-pressed="false" title="SICARD"></button><button type="button" class="cv-system-dot" data-project-select="fad-stats" aria-label="FAD-Stats 2.0" aria-pressed="false" title="FAD-Stats 2.0"></button><button type="button" class="cv-system-dot" data-project-select="ahp" aria-label="Interactive AHP Calculator" aria-pressed="false" title="Interactive AHP Calculator"></button><button type="button" class="cv-system-dot" data-project-select="smart-router" aria-label="PLI — Smart Router" aria-pressed="false" title="PLI — Smart Router"></button><button type="button" class="cv-system-dot" data-project-select="reporta" aria-label="PLI — Reporta" aria-pressed="false" title="PLI — Reporta"></button><button type="button" class="cv-system-dot" data-project-select="hazardtrack" aria-label="PLI-HazardTrack" aria-pressed="false" title="PLI-HazardTrack"></button><button type="button" class="cv-system-dot" data-project-select="infosiga" aria-label="Infosiga SP Accidents — Exploratory Analysis" aria-pressed="false" title="Infosiga SP Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="acidentes-der" aria-label="DER Accidents — Exploratory Analysis" aria-pressed="false" title="DER Accidents — Exploratory Analysis"></button><button type="button" class="cv-system-dot" data-project-select="densidade-malha" aria-label="State Road Network Density — SP" aria-pressed="false" title="State Road Network Density — SP"></button><button type="button" class="cv-system-dot" data-project-select="aderencia" aria-label="Indicator Adherence Calculator 2.0" aria-pressed="false" title="Indicator Adherence Calculator 2.0"></button><button type="button" class="cv-system-dot" data-project-select="estadualizacao" aria-label="Road Jurisdictionalization DER/SP" aria-pressed="false" title="Road Jurisdictionalization DER/SP"></button><button type="button" class="cv-system-dot" data-project-select="fad-slope" aria-label="FAD-Slope (Google Earth Engine)" aria-pressed="false" title="FAD-Slope (Google Earth Engine)"></button><button type="button" class="cv-system-dot" data-project-select="embarcadores" aria-label="Shipper Interview Form" aria-pressed="false" title="Shipper Interview Form"></button><button type="button" class="cv-system-dot" data-project-select="consultoria" aria-label="Custom Solutions &amp; Consulting" aria-pressed="false" title="Custom Solutions &amp; Consulting"></button>
-      </div></div>
       <p class="cv-atlas-position" role="status" aria-live="polite"></p>
     </section>
 
