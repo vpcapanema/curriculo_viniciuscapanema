@@ -102,4 +102,8 @@
   .nav.cv-vpc-header:has(.cv-menu-area) .logo { align-items: flex-start; text-align: left; }
   .nav.cv-vpc-header:has(.cv-menu-area) .logo-meta { justify-content: flex-start; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { justify-content: flex-end; }
+  /* O menu não faz parte da linha de controles: fica no canto superior direito. */
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-inner { position: relative; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions { position: static; }
+  .nav.cv-vpc-header .nav-actions .cv-menu-area { position: absolute; top: 12px; right: 14px; }
 }
