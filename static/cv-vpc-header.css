@@ -193,3 +193,10 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
 @media (min-width: 701px) and (max-width: 720px) {
   .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-area) { --cv-menu-top: calc(clamp(.7rem, 1vw, .89rem) * .575 - 5px); }
 }
+
+/* Menu alinhado à direita do bloco de controles; linhas do símbolo também à direita. */
+.nav.cv-vpc-header .cv-menu-icon i { left: auto; right: 0; }
+@media (min-width: 701px) {
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-menu-area { left: auto; right: 0; }
+  .nav.cv-vpc-header .cv-menu-toggle { padding-right: 0; }
+}
