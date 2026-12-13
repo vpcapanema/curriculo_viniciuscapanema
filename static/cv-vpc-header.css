@@ -9,9 +9,9 @@
 .nav.cv-vpc-header {
   --vpc-header-lime: #8dd500;
   --vpc-header-text: #cfdaea;
-  --vpc-controls-size: 38px;
+  --vpc-controls-size: 19px;
   --vpc-controls-inline-offset: 8px;
-  --vpc-controls-block-offset: 7px;
+  --vpc-controls-block-offset: 0px;
 }
 .nav.cv-vpc-header .logo,
 .nav.cv-vpc-header .nav-actions > .btn,
@@ -25,7 +25,7 @@
 .nav.cv-vpc-header .nav-actions .cv-language-selector {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 3px;
 }
 .nav.cv-vpc-header .nav-actions :is(.cv-language-option, .cv-theme-control) {
   display: inline-grid;
@@ -36,7 +36,7 @@
   height: var(--vpc-controls-size);
   min-width: var(--vpc-controls-size);
   min-height: var(--vpc-controls-size);
-  margin: 3px;
+  margin: 2px;
   position: relative;
   inset-inline-start: var(--vpc-controls-inline-offset);
   inset-block-start: var(--vpc-controls-block-offset);
@@ -61,14 +61,19 @@
 .cv-language-option img {
   display: block;
   border-radius: 2px;
-  width: 23px;
+  width: 12px;
   height: auto;
 }
-.cv-theme-control svg { width: 17px; height: 17px; pointer-events: none; }
+.cv-theme-control svg { width: 9px; height: 9px; pointer-events: none; }
+/* Header em linha: aproxima os três controles da borda direita da página. */
+@media (min-width: 701px) {
+  /* O contêiner do header termina a ~54px da borda em telas largas; abaixo disso, já a 16px. */
+  .nav.cv-vpc-header { --vpc-controls-inline-offset: calc(8px + max(0px, (100vw - 1364px) / 2)); }
+}
 @media (max-width: 480px) {
   .nav.cv-vpc-header {
     --vpc-controls-inline-offset: 5px;
-    --vpc-controls-block-offset: 5px;
+    --vpc-controls-block-offset: 0px;
   }
 }
 .cv-theme-control .cv-theme-sun { display: none; }
