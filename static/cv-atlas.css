@@ -127,7 +127,7 @@
    "Da concepção à implantação de soluções" do site da VPC. */
 .cv-atlas-portfolio .pf-intro{--pf-blue:#11b8d8;--pf-strong:#fff;--pf-green:#8dd500;--pf-line:rgb(255 255 255/14%);--pf-note:rgb(255 255 255/5%)}
 :root.light .cv-atlas-portfolio .pf-intro{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#4f8f00;--pf-line:#dce5ec;--pf-note:#f4f8fb}
-.cv-atlas-portfolio .pf-intro::before{top:0;transform:none}
+.cv-atlas-portfolio .pf-intro::before{top:0;right:0;transform:none}
 .cv-atlas-portfolio .pf-intro p{max-width:none;margin:0;font-size:1.03rem;line-height:1.7;text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto}
 .cv-atlas-portfolio .pf-intro strong{color:var(--pf-strong)}
 .cv-atlas-portfolio .pf-intro strong.pf-outcome{color:var(--pf-green)}

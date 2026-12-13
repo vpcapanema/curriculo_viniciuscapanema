@@ -179,7 +179,7 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
 /* Portfólio: bloco de menu e controles na mesma posição relativa do currículo
    (linha de botões a 13px da base da navbar; no celular, menu a 13px do topo). */
 @media (min-width: 701px) {
-  .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-block-offset: 31px; --cv-menu-top: -7px; }
+  .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-block-offset: 34px; --cv-menu-top: calc(clamp(.7rem, 1vw, .89rem) * .575 - 8px); }
 }
 @media (max-width: 700px) {
   .cv-atlas-portfolio .nav.cv-vpc-header .nav-inner { padding-block: 12px; }
@@ -189,3 +189,7 @@ h2[id^="cv-"], #publicacoes, #projetos-sistemas, #technology-projects { scroll-m
 
 /* Sublinhado dos itens do menu: invisível em repouso (evita resto de 1px por arredondamento). */
 .nav.cv-vpc-header .cv-menu-panel a:not(:hover):not(:focus-visible)::after { opacity: 0; }
+/* Portfólio, 701–720px (menu só com o símbolo): mesmo alinhamento ao slogan. */
+@media (min-width: 701px) and (max-width: 720px) {
+  .cv-atlas-portfolio .nav.cv-vpc-header:has(.cv-menu-area) { --cv-menu-top: calc(clamp(.7rem, 1vw, .89rem) * .575 - 5px); }
+}
