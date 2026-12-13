@@ -139,7 +139,7 @@
     margin-bottom: var(--cv-controls-bottom, 0px);
   }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-text-control[href*="portfolio"] { grid-area: port; }
-  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions :is(.cv-text-control[download], .cv-text-control[href*="index"]) { grid-area: cv; }
+  .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions :is(.cv-text-control[download], .cv-text-control[href*="curriculo-"]) { grid-area: cv; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-language-selector { grid-area: lang; }
   .nav.cv-vpc-header:has(.cv-menu-area) .nav-actions .cv-theme-control { grid-area: tema; }
 }
