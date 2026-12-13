@@ -3,9 +3,6 @@
 :root.light {
   color-scheme:light;
   --atlas-section-green:var(--vpc-green);
-  --vpc-opening:var(--vpc-band-light);
-  --vpc-territory:var(--vpc-band-light);
-  --vpc-institutional:var(--vpc-band-light);
   --bg:var(--vpc-band-light);
   --bg-soft:var(--vpc-paper-light);
   --fg:var(--vpc-text-light);
@@ -18,26 +15,38 @@
   --accent-light:var(--vpc-line-light);
 }
 :root:not(.light) { color-scheme:dark; }
-:root.light .vpc-band {
+/* Light mode: zebra like the VPC home, always starting white, alternating with the blue-green gradient. */
+:root.light .vpc-band.vpc-zebra-white{--vpc-band-background:var(--vpc-band-light)}
+:root.light .vpc-band.vpc-zebra-white::before{display:none}
+:root.light .vpc-band.vpc-zebra-ink{
+  --vpc-band-background:var(--vpc-territory);
+  --fg:#fff;--vpc-title:#fff;--muted:#c9dce4;--surface:#0b2142;--surface-2:#102d54;
+  --line:#385171;--accent:var(--vpc-lime);--accent-2:var(--vpc-lime);--accent-light:#385171;
+  --atlas-section-green:var(--vpc-lime);
+}
+:root.light .vpc-band.vpc-zebra-ink :is(.card,.panel){background:rgb(3 16 43 / 64%);border-color:#385171}
+:root.light .vpc-band.vpc-zebra-ink .btn:not(.btn-primary){color:#fff;background:rgb(3 16 43 / 35%);border-color:rgb(255 255 255 / 25%)}
+:root.light .vpc-band.vpc-zebra-ink .btn:not(.btn-primary):hover{background:rgb(255 255 255 / 9%);border-color:var(--vpc-lime)}
+:root.light .vpc-band.vpc-zebra-ink :where(a,button):focus-visible{outline-color:var(--vpc-lime)}
+:root.light .vpc-band.vpc-zebra-white {
   --fg:var(--vpc-text-light);--muted:var(--vpc-muted-light);
   --surface:var(--vpc-card-light);--surface-2:var(--vpc-paper-light);
   --line:var(--vpc-line-light);--accent:var(--vpc-navy);--accent-2:var(--vpc-navy);
   --accent-light:var(--vpc-line-light);--vpc-title:var(--vpc-text-light);
 }
 :root.light .vpc-band.vpc-contact { --vpc-title:var(--vpc-navy);--fg:var(--vpc-navy); }
-:root.light .vpc-band :is(.card,.panel,.hero-stats) {
+:root.light .vpc-band.vpc-zebra-white :is(.card,.panel,.hero-stats) {
   background:var(--vpc-card-light);border-color:var(--vpc-line-light);
   box-shadow:0 12px 24px rgb(7 27 69 / 7%);
 }
-:root.light .vpc-band .card:hover{border-color:var(--vpc-green)}
-:root.light .vpc-opening::before{display:none}
-:root.light .vpc-band :is(.hero-text h1 span,.hero-stat strong,.leadership-role){color:var(--atlas-section-green)}
-:root.light .vpc-band .hero-stat-title{color:var(--vpc-muted-light)}
-:root.light .vpc-band .btn:not(.btn-primary){background:var(--vpc-card-light);color:var(--vpc-navy);border-color:var(--vpc-line-light)}
-:root.light .vpc-band .btn:not(.btn-primary):hover{background:var(--vpc-paper-light);border-color:var(--vpc-green)}
-:root.light .vpc-band :where(a,button):focus-visible{outline-color:var(--atlas-section-green)}
-:root.light .vpc-band .hero-avatar img{border-color:var(--vpc-line-light)}
-:root.light .vpc-band .cv-system-metrics{background:var(--vpc-paper-light)}
+:root.light .vpc-band.vpc-zebra-white .card:hover{border-color:var(--vpc-green)}
+:root.light .vpc-band.vpc-zebra-white :is(.hero-text h1 span,.hero-stat strong,.leadership-role){color:var(--atlas-section-green)}
+:root.light .vpc-band.vpc-zebra-white .hero-stat-title{color:var(--vpc-muted-light)}
+:root.light .vpc-band.vpc-zebra-white .btn:not(.btn-primary){background:var(--vpc-card-light);color:var(--vpc-navy);border-color:var(--vpc-line-light)}
+:root.light .vpc-band.vpc-zebra-white .btn:not(.btn-primary):hover{background:var(--vpc-paper-light);border-color:var(--vpc-green)}
+:root.light .vpc-band.vpc-zebra-white :where(a,button):focus-visible{outline-color:var(--atlas-section-green)}
+:root.light .vpc-band.vpc-zebra-white .hero-avatar img{border-color:var(--vpc-line-light)}
+:root.light .vpc-band.vpc-zebra-white .cv-system-metrics{background:var(--vpc-paper-light)}
 :root.light .cv-atlas-gallery .cv-system-name i{color:var(--atlas-section-green);background:var(--vpc-paper-light)}
 .cv-atlas-portfolio .vpc-band :is(h1,h2){color:var(--atlas-section-green)}
 .cv-atlas-portfolio :is(#solucoes,#tecnologias,[id^="projeto-"]){scroll-margin-top:9rem}
@@ -126,7 +135,7 @@
 /* Portfólio — abertura em blocos com sequência lógica, no padrão da seção
    "Da concepção à implantação de soluções" do site da VPC. */
 .cv-atlas-portfolio .pf-intro{--pf-blue:#11b8d8;--pf-strong:#fff;--pf-green:#8dd500;--pf-line:rgb(255 255 255/14%);--pf-note:rgb(255 255 255/5%)}
-:root.light .cv-atlas-portfolio .pf-intro{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#4f8f00;--pf-line:#dce5ec;--pf-note:#f4f8fb}
+:root.light .cv-atlas-portfolio .vpc-zebra-white .pf-intro{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#4f8f00;--pf-line:#dce5ec;--pf-note:#f4f8fb}
 .cv-atlas-portfolio .pf-intro::before{top:0;right:0;transform:none}
 .cv-atlas-portfolio .pf-intro p{max-width:none;margin:0;font-size:1.03rem;line-height:1.7;text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto}
 .cv-atlas-portfolio .pf-intro strong{color:var(--pf-strong)}
@@ -157,7 +166,7 @@
 /* Soluções em produção — padrão da seção de áreas do site da VPC: área do
    conhecimento à esquerda e pilha de cards à direita (frente + 2 de cada lado). */
 .cv-atlas-gallery.pf-areas{--pf-blue:#11b8d8;--pf-strong:#fff;--pf-green:#8dd500;--pf-line:rgb(255 255 255/18%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto auto;column-gap:clamp(2.5rem,5vw,5rem);align-items:stretch;max-width:none;margin-top:2.4rem}
-:root.light .cv-atlas-gallery.pf-areas{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#67b900;--pf-line:#dce5ec}
+:root.light .vpc-zebra-white .cv-atlas-gallery.pf-areas{--pf-blue:#0878d1;--pf-strong:#071b45;--pf-green:#67b900;--pf-line:#dce5ec}
 .pf-areas .pf-area{grid-column:1;grid-row:1 / 3;align-self:center;padding-left:clamp(1rem,5vw,4rem)}
 .pf-areas .pf-area-kicker{margin:0 0 1.15rem;color:var(--pf-blue);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .pf-areas .pf-area-troca h3{max-width:17ch;margin:0 0 1.1rem;color:var(--pf-strong);font-size:clamp(2.1rem,3.8vw,3.65rem);font-weight:800;letter-spacing:-.045em;line-height:1.15}
