@@ -19,6 +19,8 @@
     { offset: 30, scale: .80, opacity: .68 },
   ];
 
+  const compact = matchMedia('(max-width: 700px)');
+
   const render = () => {
     const n = filtered.length;
     cards.forEach(card => {
@@ -33,7 +35,8 @@
       const ahead = (index - active + n) % n;
       const distance = ahead > n / 2 ? ahead - n : ahead;
       const layer = Math.abs(distance);
-      const appearance = layers[layer];
+      // No celular, apenas o card principal e dois de cada lado.
+      const appearance = layer > (compact.matches ? 2 : layers.length - 1) ? undefined : layers[layer];
       const front = layer === 0;
       card.hidden = !appearance;
       card.inert = !front;
@@ -103,6 +106,7 @@
   deck.addEventListener('dragstart', e => { if (e.target.closest('.cv-atlas-open')) e.preventDefault(); });
   const initial = cards.findIndex(card => '#'+card.id === location.hash);
   if (initial>=0) active=initial;
+  compact.addEventListener('change', () => render());
   gallery.setAttribute('data-enhanced','');
   render();
 })();
