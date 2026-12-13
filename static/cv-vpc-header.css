@@ -85,7 +85,7 @@
 @media (min-width: 701px) {
   /* O contêiner do header termina a ~54px da borda em telas largas; abaixo disso, já a 16px. */
   .nav.cv-vpc-header {
-    --vpc-controls-inline-offset: calc(8px + max(0px, (100vw - 1364px) / 2));
+    --vpc-controls-inline-offset: max(0px, (100vw - 1364px) / 2 - 16px);
   }
   /* Currículo: centro dos controles na altura da linha de e-mail e local. */
   .nav.cv-vpc-header:has(.cv-menu-area) { --vpc-controls-block-offset: 25px; }
